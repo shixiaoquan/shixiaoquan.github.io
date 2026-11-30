@@ -1,9 +1,9 @@
 # 投资决策日报 · 收盘前瞻
 
-**2026年11月30日 17:43（北京时间）** · 午后至收盘策略 · 隔夜风险预案
+**2026年11月30日 22:41（北京时间）** · 午后至收盘策略 · 隔夜风险预案
 
 > 数据来源：Yahoo Finance · Frankfurter(ECB) · FRED · Finnhub · 同花顺问财 · 量化策略引擎  
-> 行情更新：2026-11-30 09:02 · 宏观：2026-11-30 09:02 · 问财：2026-11-30 11:21
+> 行情更新：2026-11-30 17:45 · 宏观：2026-11-30 17:45 · 问财：2026-11-30 11:21
 
 ---
 
@@ -11,11 +11,11 @@
 
 本报告为**收盘前瞻**，尾盘仓位管理、止损/止盈距离、次日开盘前需跟踪的变量。
 
-全球跟踪指数平均涨跌 **+2.11%**，综合情绪 **偏多**。风险偏好有所修复，战术端可适度提高对突破信号的响应灵敏度，但仍需严守单笔止损。
+全球跟踪指数平均涨跌 **+1.70%**，综合情绪 **偏多**。风险偏好有所修复，战术端可适度提高对突破信号的响应灵敏度，但仍需严守单笔止损。
 
 A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
-战役仓 XRPS 模拟收益率 +11.24%，按网格与月线纪律执行。
+战役仓 XRPS 模拟收益率 +8.78%，按网格与月线纪律执行。
 
 战术端暂无 buy 突破信号，建议以观察为主。
 
@@ -26,16 +26,16 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 ### 1.1 全球指数
 
 跟踪 6 只主要指数：上涨 **6** 只、
-下跌 **0** 只，平均涨跌 **+2.11%**。
+下跌 **0** 只，平均涨跌 **+1.70%**。
 
-**美股** +1.70%（偏强）；**港股** +2.11%（偏强）；**A股** +3.73%（偏强）。相对强势区域：美股、港股、A股。
+**美股** +1.70%（偏强）；**港股** +0.92%（偏强）；**A股** +1.89%（偏强）。相对强势区域：美股、港股、A股。
 
 **波动居前指数：**
 
-- **上证指数** 3,606.49，日涨跌 +3.73%（周 +2.06% / 月 -1.23%）
+- **日经 225** 60,070.75，日涨跌 +2.32%（周 +6.44% / 月 -6.07%）
 - **纳斯达克** 24,129.50，日涨跌 +2.31%（周 +1.05% / 月 -9.12%）
-- **恒生指数** 22,694.77，日涨跌 +2.11%（周 +1.27% / 月 -1.15%）
-- **日经 225** 59,718.70，日涨跌 +1.72%（周 +5.82% / 月 -6.62%）
+- **上证指数** 3,674.49，日涨跌 +1.89%（周 +3.83% / 月 +2.10%）
+- **标普 500** 7,297.49，日涨跌 +1.60%（周 +1.70% / 月 -5.77%）
 
 ### 1.2 A股短线情绪
 
@@ -43,7 +43,7 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 ### 1.3 宏观与跨资产
 
-- **VIX** 23.8（elevated）
+- **VIX** 23.5（elevated）
 - **美10Y收益率** 4.94%
 - **10Y-2Y 利差（FRED）** 0.25%（偏窄）
 - **USDCNH** 6.6500（日 —）
@@ -58,11 +58,11 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 - 美国CPI指数：337.5（变动 +1.05%，2026-10-01）
 
 **Finnhub 宏观要闻**
-- [Iran's supreme leader orders intelligence ministry overhaul - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5)（Reuters）
+- [Oil gains, but heads for first monthly loss in five on Middle East exports - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5)（Reuters）
+- [COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5)（Reuters）
 - [Why Friday's market rally, which even lifted Nvidia, looks like a turning point](https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html)（CNBC）
-- [Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5)（Reuters）
-- [OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5)（Reuters）
-- [Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5)（Reuters）
+- [Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlR4dWVndlhrR3o0OVZzQ0VsVlhZZjB0RXQydC16Ym1fMTU5bnZBUVByQ1dsVzA2WVN4dHB2NkpFaHIzb3pydEM3NU9nZmR3Ql9wMWRhVDdFUGE5cTRBU3NpakZHa0R2dDFFdE9yNF9fM1psaGppWGloMm9rSnRhalZqazlzTUR4dVhLLVFvcjU1ams1ZjhzWDI0MUwwa05seDE5djVBcWg3SzVyZ3U1emZjTG1jelBkQmxaZnhRbHN3SzI0VU44?oc=5)（Reuters）
+- [Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5)（Reuters）
 
 **财报日历（关注标的）**
 - **ALZN** 2026-12-07  · EPS预期 -0.23
@@ -73,7 +73,6 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 - **CAL** 2026-12-07  · EPS预期 0.66
 - 美债收益率上行，对高估值成长股形成压力。
 - 美股行业轮动：科技 领涨（+2.80%），公用事业 靠后。
-- 黄金强、原油弱 — 偏避险/衰退交易特征。
 - FRED：10Y-2Y 利差偏窄，宏观流动性预期趋紧。
 
 *数据源：Yahoo Finance、Frankfurter (ECB)、FRED (St. Louis Fed)、Finnhub*
@@ -88,15 +87,15 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 **标的**：小米集团（1810.HK）
 
-**模拟净值**：收益率 +11.24%，仓位 56.8%，持股 22,736 股，均价 24.86。
+**模拟净值**：收益率 +8.78%，仓位 55.8%，持股 22,736 股，均价 24.86。
 
 **阶段判断**：滚动做 T 期——上涨分批卖、回撤分批买，利润来自波动而非单边预测。
 
-**现价参考**：27.80 HKD。
+**现价参考**：26.72 HKD。
 
-- 下一档**滚动卖出**（涨 40%）：触发价 **36.72**，距现价 +32.10%。
+- 下一档**滚动卖出**（涨 40%）：触发价 **36.72**，距现价 +37.40%。
 
-- 下一档**回撤买回**（回撤 20%）：触发价 **25.04**，距现价 +9.90%。
+- 下一档**回撤买回**（回撤 20%）：触发价 **25.04**，距现价 +6.30%。
 
 - XRPS-X 运行正常：股数优先、成本优先、核心仓保留。
 
@@ -106,11 +105,11 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 ## 三、战术实验（荐股 v1.3）
 
-**全市场扫描**：A股最高 中芯国际(70.8分) · 港股最高 京东集团(57.3分) · 美股最高 苹果(67.5分)
+**全市场扫描**：A股最高 中国平安(70.3分) · 港股最高 京东集团(64.8分) · 美股最高 苹果(67.5分)
 
 **今日各市场代表标的**（v1.3 强趋势+突破过滤）：
 
-- **中芯国际**（A股）| 弱信号观察 | 评分 70.8 | 待突破 | 趋势过滤未过 | 止损缓冲 13.6% / 目标空间 49.1% | 决策 62.6
+- **中芯国际**（A股）| 暂不参与 | 评分 69.7 | 待突破 | 趋势过滤未过 | 止损缓冲 14.1% / 目标空间 50.6% | 决策 62.6
 
   - 逻辑：价格站上 20 日均线；价格站上 60 日均线；均线多头排列
 
@@ -118,7 +117,7 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
   - 逻辑：价格站上 20 日均线；价格站上 60 日均线；均线多头排列
 
-- **京东集团**（港股）| 弱信号观察 | 评分 57.3 | 待突破 | 趋势过滤未过 | 止损缓冲 9.0% / 目标空间 32.4% | 决策 59.0
+- **京东集团**（港股）| 弱信号观察 | 评分 64.8 | 待突破 | 趋势过滤未过 | 止损缓冲 8.9% / 目标空间 32.2% | 决策 59.0
 
   - 逻辑：价格站上 20 日均线；价格站上 60 日均线
 
@@ -134,35 +133,35 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 ## 四、投资大师风格荐股
 
-基于候选池基本面与价格特征，模拟 **7** 位投资大师选股框架（v1.2.1052）。
+基于候选池基本面与价格特征，模拟 **7** 位投资大师选股框架（v1.2.1053）。
 
-*在线学习：市场环境 risk_off · 修订 r1052 · 市场环境(risk_off)：graham×1.06、templeton×1.08、buffett×1.04、soros×0.94*
+*在线学习：市场环境 risk_off · 修订 r1053 · 市场环境(risk_off)：graham×1.06、templeton×1.08、buffett×1.04、soros×0.94*
 
 
 ### 沃伦·巴菲特 · 价值投资
 
 *以合理价格买入具有宽阔护城河、稳定盈利能力的优质企业，长期持有。*
 
-- **腾讯控股**（港股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 12.0 · PEG 4.80 · ROE 18.9%
+- **腾讯控股**（港股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 12.2 · PEG 4.90 · ROE 18.9%
 
-  - ROE 18.89% — 盈利能力稳健；PE 12.01 — 估值在能力圈合理区间
+  - ROE 18.89% — 盈利能力稳健；PE 12.25 — 估值在能力圈合理区间
 
-- **中际旭创**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 18.7 · PEG 11.22 · ROE 44.1%
+- **中际旭创**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 19.3 · PEG 11.57 · ROE 44.1%
 
-  - ROE 44.15% — 资本回报优秀，符合巴菲特护城河标准；PE 18.74 — 估值在能力圈合理区间
+  - ROE 44.15% — 资本回报优秀，符合巴菲特护城河标准；PE 19.32 — 估值在能力圈合理区间
 
 
 ### 本杰明·格雷厄姆 · 深度价值
 
 *安全边际是投资核心：在价格显著低于内在价值时分批买入，分散持有。*
 
-- **宁德时代**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 10.6 · PEG 0.82 · ROE 24.4%
+- **宁德时代**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 10.8 · PEG 0.83 · ROE 24.4%
 
-  - PE 10.61 — 深度价值区间，安全边际充足；价格处于 52 周区间下沿 — 悲观定价带来安全边际
+  - PE 10.75 — 深度价值区间，安全边际充足；价格处于 52 周区间下沿 — 悲观定价带来安全边际
 
-- **招商银行**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 7.4 · PEG 2.32 · ROE 11.5%
+- **招商银行**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 7.3 · PEG 2.29 · ROE 11.5%
 
-  - PE 7.43 — 深度价值区间，安全边际充足；PB 0.91 — 资产折价，经典格雷厄姆信号
+  - PE 7.33 — 深度价值区间，安全边际充足；PB 0.9 — 资产折价，经典格雷厄姆信号
 
 
 ### 彼得·林奇 · 成长合理价 GARP
@@ -182,7 +181,7 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 *以合理价格买入伟大的公司，胜过于以便宜价格买入平庸的公司。*
 
-- **贵州茅台**（A股）| 匹配 81.0 | 符合风格 · 建议关注 | PE 22.4 · PEG 5.59 · ROE 31.2%
+- **贵州茅台**（A股）| 匹配 81.0 | 符合风格 · 建议关注 | PE 22.3 · PEG 5.57 · ROE 31.2%
 
   - ROE 31.18% — 优质复利机器，芒格会长期持有；净利率 47.95% — 轻资产高毛利特征
 
@@ -195,37 +194,37 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 *在最大悲观时买入，在最大乐观时卖出；关注被错杀的优质资产。*
 
-- **腾讯控股**（港股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 12.0 · PEG 4.80 · ROE 18.9%
+- **腾讯控股**（港股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 12.2 · PEG 4.90 · ROE 18.9%
 
-  - 近三月 -20.97% — 深度回调，关注基本面是否错杀；价格接近 52 周底部 — 「极度悲观时买入」
+  - 近三月 -19.79% — 深度回调，关注基本面是否错杀；价格接近 52 周底部 — 「极度悲观时买入」
 
-- **中际旭创**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 18.7 · PEG 11.22 · ROE 44.1%
+- **中际旭创**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 19.3 · PEG 11.57 · ROE 44.1%
 
-  - 近一月 -11.32% — 市场悲观，邓普顿式逆向机会；近三月 -42.83% — 深度回调，关注基本面是否错杀
+  - 近三月 -43.48% — 深度回调，关注基本面是否错杀；价格接近 52 周底部 — 「极度悲观时买入」
 
 
 ### 乔治·索罗斯 · 宏观趋势
 
 *反身性理论：趋势与认知相互强化；在宏观拐点与趋势确认时果断行动。*
 
-- **中芯国际**（A股）| 匹配 70.3 | 部分符合 · 观察等待 | PE 128.0 · PEG 1.66 · ROE 4.7%
+- **绿的谐波**（A股）| 匹配 70.3 | 部分符合 · 观察等待 | PE 364.7 · PEG 12.53 · ROE 4.4%
 
-  - 近一月 +33.09% — 趋势强劲，反身性正反馈；相对强度 +34.32% — 跑赢大盘，宏观共振
+  - 近一月 +22.05% — 趋势强劲，反身性正反馈；相对强度 +19.95% — 跑赢大盘，宏观共振
 
-- **贵州茅台**（A股）| 匹配 67.0 | 部分符合 · 观察等待 | PE 22.4 · PEG 5.59 · ROE 31.2%
+- **中芯国际**（A股）| 匹配 70.3 | 部分符合 · 观察等待 | PE 129.2 · PEG 1.68 · ROE 4.7%
 
-  - 近一月 +8.74% — 趋势强劲，反身性正反馈；相对强度 +9.97% — 跑赢大盘，宏观共振
+  - 近一月 +40.18% — 趋势强劲，反身性正反馈；相对强度 +38.08% — 跑赢大盘，宏观共振
 
 
 ### 白毛股神 Serenity · 卡脖子 · 瓶颈猎手
 
 *Own the bottleneck, not the brand — 不买 AI/机器人终端龙头，寻找供应链中绕不过、短期内无法替代的上游稀缺环节（紫苏叶理论）。*
 
-- **绿的谐波**（A股）| 匹配 82.0 | 符合风格 · 建议关注 | PE 308.2 · PEG 10.59 · ROE 4.4%
+- **绿的谐波**（A股）| 匹配 79.8 | 符合风格 · 建议关注 | PE 364.7 · PEG 12.53 · ROE 4.4%
 
   - 精密减速器 — AI/机器人供应链瓶颈相关环节；紫苏叶环节 · 精密减速器 — 人形机器人卡脖子环节
 
-- **中际旭创**（A股）| 匹配 61.9 | 部分符合 · 观察等待 | PE 18.7 · PEG 11.22 · ROE 44.1%
+- **中际旭创**（A股）| 匹配 62.0 | 部分符合 · 观察等待 | PE 19.3 · PEG 11.57 · ROE 44.1%
 
   - 光模块 — AI/机器人供应链瓶颈相关环节；紫苏叶环节 · 光模块 — CPO/光互连供应链瓶颈
 
