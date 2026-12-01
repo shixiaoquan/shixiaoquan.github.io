@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T06:46:08+00:00",
+  "updatedAt": "2026-12-01T11:33:00+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 3,
-    "pipelinesStale": 3,
-    "automation": "3 条流水线过期",
+    "pipelinesHealthy": 4,
+    "pipelinesStale": 2,
+    "automation": "2 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -13,8 +13,8 @@
     "strategyVersion": "v1.3.0",
     "strategyName": "三市场趋势策略（强趋势+突破过滤）",
     "masterLearnRevision": 1054,
-    "masterLearnUpdatedAt": "2026-11-30T22:56:23+00:00",
-    "masterAvgWinRate": 33.7,
+    "masterLearnUpdatedAt": "2026-12-01T11:32:32+00:00",
+    "masterAvgWinRate": 29.0,
     "recoHistoryRecords": 80,
     "strategyCatalogCount": 4,
     "currentPaperSystem": "XRPS-X-1.0",
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-11-30T23:29:51+00:00",
+    "updatedAt": "2026-12-01T11:32:59+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-truth",
@@ -210,18 +210,18 @@
       "name": "行情·荐股·模拟盘",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-11-30T22:56:47+00:00",
-      "status": "stale",
-      "ageMinutes": 469
+      "updatedAt": "2026-12-01T11:32:59+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "macro",
       "name": "宏观与跨资产",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-11-30T22:56:38+00:00",
-      "status": "stale",
-      "ageMinutes": 469
+      "updatedAt": "2026-12-01T11:32:49+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "truth",
@@ -230,7 +230,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-01T02:34:01+00:00",
       "status": "stale",
-      "ageMinutes": 252
+      "ageMinutes": 538
     },
     {
       "id": "wencai",
@@ -238,8 +238,8 @@
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-01T06:45:05+00:00",
-      "status": "ok",
-      "ageMinutes": 1
+      "status": "stale",
+      "ageMinutes": 287
     },
     {
       "id": "reports",
@@ -248,7 +248,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-01T05:07:34+08:00",
       "status": "ok",
-      "ageMinutes": 578
+      "ageMinutes": 865
     },
     {
       "id": "backtest",
@@ -257,9 +257,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-11-29T09:45:27+00:00",
       "status": "ok",
-      "ageMinutes": 2700
+      "ageMinutes": 2987
     }
   ],
-  "triggeredBy": "Update Wencai Data",
-  "runId": "46592799800"
+  "triggeredBy": "Update Market Data",
+  "runId": "46637356234"
 }
