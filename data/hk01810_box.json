@@ -1,7 +1,7 @@
 {
   "version": 1,
   "rulesVersion": "1.0.0",
-  "updatedAt": "2026-12-01T11:32:58+00:00",
+  "updatedAt": "2026-12-02T09:21:53+00:00",
   "symbol": "1810.HK",
   "symbolAlias": "HK01810",
   "name": "小米集团-W",
@@ -58,25 +58,17 @@
     }
   ],
   "quote": {
-    "price": 25.66,
-    "previousClose": 26.72,
-    "change": -1.06,
-    "changePct": -3.97,
-    "dayOpen": 26.0,
-    "dayHigh": 26.16,
-    "dayLow": 25.38,
-    "volume": 181099166,
-    "avgVolume20": 178968424,
-    "asOf": "2026-12-01",
+    "price": 24.92,
+    "previousClose": 25.66,
+    "change": -0.74,
+    "changePct": -2.88,
+    "dayOpen": 25.34,
+    "dayHigh": 25.74,
+    "dayLow": 24.78,
+    "volume": 181749718,
+    "avgVolume20": 179058177,
+    "asOf": "2026-12-02",
     "recentBars": [
-      {
-        "date": "2026-11-04",
-        "open": 28.1,
-        "high": 28.84,
-        "low": 27.62,
-        "close": 28.76,
-        "volume": 179954271
-      },
       {
         "date": "2026-11-05",
         "open": 30.0,
@@ -227,21 +219,29 @@
         "high": 26.16,
         "low": 25.38,
         "close": 25.66,
-        "volume": 181099166
+        "volume": 181098766
+      },
+      {
+        "date": "2026-12-02",
+        "open": 25.34,
+        "high": 25.74,
+        "low": 24.78,
+        "close": 24.92,
+        "volume": 181749718
       }
     ]
   },
-  "positionInBox": 0.06,
+  "positionInBox": 0.0,
   "advice": {
-    "action": "buy",
-    "actionLabel": "买入第1份",
-    "tone": "buy",
-    "operate": true,
-    "title": "进入买区 25.44–26.00",
-    "detail": "现价 25.66。按收盘价确认后买入第1份（1/3）。每手 200 股。收盘跌破 21.30 全部止损。",
-    "emptyAdvice": "买入第1份（1/3）",
-    "holdingAdvice": "若尚未买过该档，可加第1份",
-    "zoneId": "t1"
+    "action": "wait",
+    "actionLabel": "等待买区",
+    "tone": "neutral",
+    "operate": false,
+    "title": "现价 24.92 低于日常箱下沿",
+    "detail": "尚未进入第2份买区 23.00–24.00。收盘跌破 21.30 则清仓逻辑启动。",
+    "emptyAdvice": "等待进入 23.00–24.00",
+    "holdingAdvice": "持有观察；不在空白区加仓",
+    "zoneId": "gap_t1_t2"
   },
   "error": null
 }
