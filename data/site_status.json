@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T13:38:47+00:00",
+  "updatedAt": "2026-12-03T18:00:20+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 2,
-    "pipelinesStale": 4,
-    "automation": "4 条流水线过期",
+    "pipelinesHealthy": 3,
+    "pipelinesStale": 3,
+    "automation": "3 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -228,7 +228,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-03T11:49:00+00:00",
       "status": "stale",
-      "ageMinutes": 109
+      "ageMinutes": 371
     },
     {
       "id": "macro",
@@ -237,16 +237,16 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-03T11:48:53+00:00",
       "status": "stale",
-      "ageMinutes": 109
+      "ageMinutes": 371
     },
     {
       "id": "truth",
       "name": "Truth Social 镜像",
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
-      "updatedAt": "2026-12-02T15:58:06+00:00",
-      "status": "stale",
-      "ageMinutes": 1300
+      "updatedAt": "2026-12-03T18:00:16+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "wencai",
@@ -255,7 +255,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-03T04:52:45+00:00",
       "status": "stale",
-      "ageMinutes": 526
+      "ageMinutes": 787
     },
     {
       "id": "reports",
@@ -264,7 +264,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-03T18:04:37+08:00",
       "status": "ok",
-      "ageMinutes": 214
+      "ageMinutes": 475
     },
     {
       "id": "backtest",
@@ -273,9 +273,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-11-29T09:45:27+00:00",
       "status": "ok",
-      "ageMinutes": 5993
+      "ageMinutes": 6254
     }
   ],
-  "triggeredBy": "Continuous Evolution",
-  "runId": "47117807037"
+  "triggeredBy": "Update Truth Social",
+  "runId": "47168744254"
 }
