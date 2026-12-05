@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:21:12+00:00",
+  "updatedAt": "2026-12-05T13:40:41+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-05T09:24:13+00:00",
+    "updatedAt": "2026-12-05T13:40:41+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -122,14 +122,6 @@
         "title": "流水线过期 · 宏观与跨资产",
         "reason": "stale",
         "cursorPrompt": "检查工作流 update-market-data.yml 日志与 Secrets。"
-      },
-      {
-        "id": "fix-pipeline-truth",
-        "type": "fix_pipeline",
-        "priority": "high",
-        "title": "流水线过期 · Truth Social 镜像",
-        "reason": "stale",
-        "cursorPrompt": "检查工作流 update-truth-social.yml 日志与 Secrets。"
       },
       {
         "id": "fix-pipeline-wencai",
@@ -157,8 +149,8 @@
       }
     ],
     "summary": {
-      "total": 6,
-      "high": 4,
+      "total": 5,
+      "high": 3,
       "topAction": "检查工作流 update-market-data.yml 日志与 Secrets。"
     }
   },
@@ -228,7 +220,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-04T07:25:57+00:00",
       "status": "stale",
-      "ageMinutes": 1795
+      "ageMinutes": 1814
     },
     {
       "id": "macro",
@@ -237,7 +229,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-04T07:25:48+00:00",
       "status": "stale",
-      "ageMinutes": 1795
+      "ageMinutes": 1814
     },
     {
       "id": "truth",
@@ -246,7 +238,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-05T09:13:16+00:00",
       "status": "stale",
-      "ageMinutes": 247
+      "ageMinutes": 267
     },
     {
       "id": "wencai",
@@ -255,7 +247,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-05T13:20:25+00:00",
       "status": "ok",
-      "ageMinutes": 0
+      "ageMinutes": 20
     },
     {
       "id": "reports",
@@ -264,7 +256,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-05T20:45:40+08:00",
       "status": "ok",
-      "ageMinutes": 35
+      "ageMinutes": 55
     },
     {
       "id": "backtest",
@@ -273,9 +265,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-11-29T09:45:27+00:00",
       "status": "ok",
-      "ageMinutes": 8855
+      "ageMinutes": 8875
     }
   ],
-  "triggeredBy": "Update Wencai Data",
-  "runId": "47524408237"
+  "triggeredBy": "Update Market Data",
+  "runId": "47526266856"
 }
