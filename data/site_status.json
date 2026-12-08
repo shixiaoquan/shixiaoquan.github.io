@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T08:23:58+00:00",
+  "updatedAt": "2026-12-08T11:47:19+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 4,
-    "pipelinesStale": 2,
-    "automation": "2 条流水线过期",
+    "pipelinesHealthy": 2,
+    "pipelinesStale": 4,
+    "automation": "4 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -214,8 +214,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-08T08:23:58+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 203
     },
     {
       "id": "macro",
@@ -223,8 +223,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-08T08:23:50+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 203
     },
     {
       "id": "truth",
@@ -233,7 +233,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-08T04:18:40+00:00",
       "status": "stale",
-      "ageMinutes": 245
+      "ageMinutes": 448
     },
     {
       "id": "wencai",
@@ -242,16 +242,16 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-08T02:56:31+00:00",
       "status": "stale",
-      "ageMinutes": 327
+      "ageMinutes": 530
     },
     {
       "id": "reports",
       "name": "投资决策研报",
       "schedule": "09:00 / 12:00 / 16:00 北京时间",
       "workflow": "generate-investment-report.yml",
-      "updatedAt": "2026-12-08T05:40:08+08:00",
+      "updatedAt": "2026-12-08T19:47:19+08:00",
       "status": "ok",
-      "ageMinutes": 643
+      "ageMinutes": 0
     },
     {
       "id": "backtest",
@@ -260,9 +260,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-06T09:47:34+00:00",
       "status": "ok",
-      "ageMinutes": 2796
+      "ageMinutes": 2999
     }
   ],
-  "triggeredBy": "Update Market Data",
-  "runId": "48019092172"
+  "triggeredBy": "Generate Investment Report",
+  "runId": "48053061688"
 }
