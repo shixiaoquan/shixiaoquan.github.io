@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T15:42:54+00:00",
+  "updatedAt": "2026-12-08T16:58:23+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 4,
-    "pipelinesStale": 2,
-    "automation": "2 条流水线过期",
+    "pipelinesHealthy": 2,
+    "pipelinesStale": 4,
+    "automation": "4 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-08T08:23:58+00:00",
+    "updatedAt": "2026-12-08T16:58:23+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -215,7 +215,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-08T08:23:58+00:00",
       "status": "stale",
-      "ageMinutes": 438
+      "ageMinutes": 514
     },
     {
       "id": "macro",
@@ -224,7 +224,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-08T08:23:50+00:00",
       "status": "stale",
-      "ageMinutes": 439
+      "ageMinutes": 514
     },
     {
       "id": "truth",
@@ -232,8 +232,8 @@
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-08T15:42:51+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 75
     },
     {
       "id": "wencai",
@@ -241,8 +241,8 @@
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-08T14:14:48+00:00",
-      "status": "ok",
-      "ageMinutes": 88
+      "status": "stale",
+      "ageMinutes": 163
     },
     {
       "id": "reports",
@@ -251,7 +251,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-08T22:59:43+08:00",
       "status": "ok",
-      "ageMinutes": 43
+      "ageMinutes": 118
     },
     {
       "id": "backtest",
@@ -260,9 +260,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-06T09:47:34+00:00",
       "status": "ok",
-      "ageMinutes": 3235
+      "ageMinutes": 3310
     }
   ],
-  "triggeredBy": "Update Truth Social",
-  "runId": "48096857194"
+  "triggeredBy": "Continuous Evolution",
+  "runId": "48112438622"
 }
