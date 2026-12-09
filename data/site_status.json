@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T12:41:37+00:00",
+  "updatedAt": "2026-12-09T13:31:45+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 3,
-    "pipelinesStale": 3,
-    "automation": "3 条流水线过期",
+    "pipelinesHealthy": 4,
+    "pipelinesStale": 2,
+    "automation": "2 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -223,7 +223,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-09T05:05:41+00:00",
       "status": "stale",
-      "ageMinutes": 455
+      "ageMinutes": 506
     },
     {
       "id": "macro",
@@ -232,16 +232,16 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-09T05:05:33+00:00",
       "status": "stale",
-      "ageMinutes": 456
+      "ageMinutes": 506
     },
     {
       "id": "truth",
       "name": "Truth Social 镜像",
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
-      "updatedAt": "2026-12-09T01:28:57+00:00",
-      "status": "stale",
-      "ageMinutes": 672
+      "updatedAt": "2026-12-09T13:31:43+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "wencai",
@@ -250,7 +250,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-09T12:40:28+00:00",
       "status": "ok",
-      "ageMinutes": 1
+      "ageMinutes": 51
     },
     {
       "id": "reports",
@@ -259,7 +259,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-09T20:35:12+08:00",
       "status": "ok",
-      "ageMinutes": 6
+      "ageMinutes": 56
     },
     {
       "id": "backtest",
@@ -268,9 +268,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-06T09:47:34+00:00",
       "status": "ok",
-      "ageMinutes": 4494
+      "ageMinutes": 4544
     }
   ],
-  "triggeredBy": "Update Wencai Data",
-  "runId": "48303937974"
+  "triggeredBy": "Update Truth Social",
+  "runId": "48313209588"
 }
