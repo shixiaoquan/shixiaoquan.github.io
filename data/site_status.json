@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T01:24:07+00:00",
+  "updatedAt": "2026-12-11T10:10:16+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 4,
-    "pipelinesStale": 2,
-    "automation": "2 条流水线过期",
+    "pipelinesHealthy": 3,
+    "pipelinesStale": 3,
+    "automation": "3 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -230,8 +230,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-11T01:24:07+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 526
     },
     {
       "id": "macro",
@@ -239,8 +239,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-11T01:23:58+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 526
     },
     {
       "id": "truth",
@@ -249,16 +249,16 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-10T20:10:33+00:00",
       "status": "stale",
-      "ageMinutes": 313
+      "ageMinutes": 839
     },
     {
       "id": "wencai",
       "name": "问财自然语言筛选",
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
-      "updatedAt": "2026-12-10T19:32:21+00:00",
-      "status": "stale",
-      "ageMinutes": 351
+      "updatedAt": "2026-12-11T10:09:11+00:00",
+      "status": "ok",
+      "ageMinutes": 1
     },
     {
       "id": "reports",
@@ -267,7 +267,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-11T09:22:59+08:00",
       "status": "ok",
-      "ageMinutes": 1
+      "ageMinutes": 527
     },
     {
       "id": "backtest",
@@ -276,9 +276,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-06T09:47:34+00:00",
       "status": "ok",
-      "ageMinutes": 6696
+      "ageMinutes": 7222
     }
   ],
-  "triggeredBy": "Update Market Data",
-  "runId": "48689714666"
+  "triggeredBy": "Update Wencai Data",
+  "runId": "48760829643"
 }
