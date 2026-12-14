@@ -1,7 +1,7 @@
 {
   "version": 1,
   "rulesVersion": "1.0.0",
-  "updatedAt": "2026-12-11T01:24:06+00:00",
+  "updatedAt": "2026-12-14T04:38:51+00:00",
   "symbol": "1810.HK",
   "symbolAlias": "HK01810",
   "name": "小米集团-W",
@@ -58,25 +58,17 @@
     }
   ],
   "quote": {
-    "price": 23.6,
-    "previousClose": 24.28,
-    "change": -0.68,
-    "changePct": -2.8,
-    "dayOpen": 24.52,
-    "dayHigh": 24.72,
-    "dayLow": 24.24,
-    "volume": 86979740,
-    "avgVolume20": 165244553,
-    "asOf": "2026-12-11",
+    "price": 24.8,
+    "previousClose": 24.1,
+    "change": 0.7,
+    "changePct": 2.9,
+    "dayOpen": 24.34,
+    "dayHigh": 25.54,
+    "dayLow": 24.32,
+    "volume": 99862572,
+    "avgVolume20": 166957429,
+    "asOf": "2026-12-14",
     "recentBars": [
-      {
-        "date": "2026-11-16",
-        "open": 29.0,
-        "high": 29.46,
-        "low": 28.7,
-        "close": 29.08,
-        "volume": 93525833
-      },
       {
         "date": "2026-11-17",
         "open": 29.08,
@@ -223,25 +215,33 @@
       },
       {
         "date": "2026-12-11",
-        "open": 24.52,
-        "high": 24.72,
-        "low": 24.24,
-        "close": 23.6,
-        "volume": 86979740
+        "open": 23.8,
+        "high": 24.28,
+        "low": 23.72,
+        "close": 24.1,
+        "volume": 114900514
+      },
+      {
+        "date": "2026-12-14",
+        "open": 24.34,
+        "high": 25.54,
+        "low": 24.32,
+        "close": 24.8,
+        "volume": 99862572
       }
     ]
   },
   "positionInBox": 0.0,
   "advice": {
-    "action": "buy",
-    "actionLabel": "买入第2份",
-    "tone": "buy",
-    "operate": true,
-    "title": "进入买区 23.00–24.00",
-    "detail": "现价 23.60。按收盘价确认后买入第2份（1/3）。每手 200 股。收盘跌破 21.30 全部止损。",
-    "emptyAdvice": "买入第2份（1/3）",
-    "holdingAdvice": "若尚未买过该档，可加第2份",
-    "zoneId": "t2"
+    "action": "wait",
+    "actionLabel": "等待买区",
+    "tone": "neutral",
+    "operate": false,
+    "title": "现价 24.80 低于日常箱下沿",
+    "detail": "尚未进入第2份买区 23.00–24.00。收盘跌破 21.30 则清仓逻辑启动。",
+    "emptyAdvice": "等待进入 23.00–24.00",
+    "holdingAdvice": "持有观察；不在空白区加仓",
+    "zoneId": "gap_t1_t2"
   },
   "error": null
 }
