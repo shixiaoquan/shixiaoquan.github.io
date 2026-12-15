@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T12:38:03+00:00",
+  "updatedAt": "2026-12-15T15:42:42+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 3,
-    "pipelinesStale": 3,
-    "automation": "3 条流水线过期",
+    "pipelinesHealthy": 4,
+    "pipelinesStale": 2,
+    "automation": "2 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -13,8 +13,8 @@
     "strategyVersion": "v1.3.0",
     "strategyName": "三市场趋势策略（强趋势+突破过滤）",
     "masterLearnRevision": 1055,
-    "masterLearnUpdatedAt": "2026-12-14T21:37:46+00:00",
-    "masterAvgWinRate": 30.6,
+    "masterLearnUpdatedAt": "2026-12-15T15:42:22+00:00",
+    "masterAvgWinRate": 27.4,
     "recoHistoryRecords": 80,
     "strategyCatalogCount": 4,
     "currentPaperSystem": "XRPS-X-1.0",
@@ -105,8 +105,24 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-14T23:03:35+00:00",
+    "updatedAt": "2026-12-15T15:42:42+00:00",
     "tasks": [
+      {
+        "id": "fix-pipeline-market",
+        "type": "fix_pipeline",
+        "priority": "high",
+        "title": "流水线过期 · 行情·荐股·模拟盘",
+        "reason": "stale",
+        "cursorPrompt": "检查工作流 update-market-data.yml 日志与 Secrets。"
+      },
+      {
+        "id": "fix-pipeline-macro",
+        "type": "fix_pipeline",
+        "priority": "high",
+        "title": "流水线过期 · 宏观与跨资产",
+        "reason": "stale",
+        "cursorPrompt": "检查工作流 update-market-data.yml 日志与 Secrets。"
+      },
       {
         "id": "fix-pipeline-truth",
         "type": "fix_pipeline",
@@ -141,9 +157,9 @@
       }
     ],
     "summary": {
-      "total": 4,
-      "high": 2,
-      "topAction": "检查工作流 update-truth-social.yml 日志与 Secrets。"
+      "total": 6,
+      "high": 4,
+      "topAction": "检查工作流 update-market-data.yml 日志与 Secrets。"
     }
   },
   "recentLog": [
@@ -205,18 +221,18 @@
       "name": "行情·荐股·模拟盘",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-14T21:38:27+00:00",
-      "status": "stale",
-      "ageMinutes": 899
+      "updatedAt": "2026-12-15T15:42:42+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "macro",
       "name": "宏观与跨资产",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-14T21:38:13+00:00",
-      "status": "stale",
-      "ageMinutes": 899
+      "updatedAt": "2026-12-15T15:42:33+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "truth",
@@ -225,7 +241,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-15T08:29:41+00:00",
       "status": "stale",
-      "ageMinutes": 248
+      "ageMinutes": 433
     },
     {
       "id": "wencai",
@@ -233,8 +249,8 @@
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-15T12:37:08+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 185
     },
     {
       "id": "reports",
@@ -243,7 +259,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-15T12:52:20+08:00",
       "status": "ok",
-      "ageMinutes": 465
+      "ageMinutes": 650
     },
     {
       "id": "backtest",
@@ -252,9 +268,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-13T15:24:26+00:00",
       "status": "ok",
-      "ageMinutes": 2713
+      "ageMinutes": 2898
     }
   ],
-  "triggeredBy": "Update Wencai Data",
-  "runId": "49541491344"
+  "triggeredBy": "Update Market Data",
+  "runId": "49579301274"
 }
