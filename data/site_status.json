@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T15:42:42+00:00",
+  "updatedAt": "2026-12-15T16:54:09+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 4,
-    "pipelinesStale": 2,
-    "automation": "2 条流水线过期",
+    "pipelinesHealthy": 2,
+    "pipelinesStale": 4,
+    "automation": "4 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-15T15:42:42+00:00",
+    "updatedAt": "2026-12-15T16:54:09+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -222,8 +222,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-15T15:42:42+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 71
     },
     {
       "id": "macro",
@@ -231,8 +231,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-15T15:42:33+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 71
     },
     {
       "id": "truth",
@@ -241,7 +241,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-15T08:29:41+00:00",
       "status": "stale",
-      "ageMinutes": 433
+      "ageMinutes": 504
     },
     {
       "id": "wencai",
@@ -250,7 +250,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-15T12:37:08+00:00",
       "status": "stale",
-      "ageMinutes": 185
+      "ageMinutes": 257
     },
     {
       "id": "reports",
@@ -259,7 +259,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-15T12:52:20+08:00",
       "status": "ok",
-      "ageMinutes": 650
+      "ageMinutes": 721
     },
     {
       "id": "backtest",
@@ -268,9 +268,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-13T15:24:26+00:00",
       "status": "ok",
-      "ageMinutes": 2898
+      "ageMinutes": 2969
     }
   ],
-  "triggeredBy": "Update Market Data",
-  "runId": "49579301274"
+  "triggeredBy": "Continuous Evolution",
+  "runId": "49595204840"
 }
