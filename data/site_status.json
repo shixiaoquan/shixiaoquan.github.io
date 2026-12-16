@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T08:07:01+00:00",
+  "updatedAt": "2026-12-16T12:12:50+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 5,
-    "pipelinesStale": 1,
-    "automation": "1 条流水线过期",
+    "pipelinesHealthy": 2,
+    "pipelinesStale": 4,
+    "automation": "4 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -222,8 +222,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-16T07:29:36+00:00",
-      "status": "ok",
-      "ageMinutes": 37
+      "status": "stale",
+      "ageMinutes": 283
     },
     {
       "id": "macro",
@@ -231,8 +231,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-16T07:29:28+00:00",
-      "status": "ok",
-      "ageMinutes": 37
+      "status": "stale",
+      "ageMinutes": 283
     },
     {
       "id": "truth",
@@ -241,7 +241,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-16T03:54:04+00:00",
       "status": "stale",
-      "ageMinutes": 252
+      "ageMinutes": 498
     },
     {
       "id": "wencai",
@@ -249,17 +249,17 @@
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-16T06:30:27+00:00",
-      "status": "ok",
-      "ageMinutes": 96
+      "status": "stale",
+      "ageMinutes": 342
     },
     {
       "id": "reports",
       "name": "投资决策研报",
       "schedule": "09:00 / 12:00 / 16:00 北京时间",
       "workflow": "generate-investment-report.yml",
-      "updatedAt": "2026-12-16T11:37:50+08:00",
+      "updatedAt": "2026-12-16T20:12:50+08:00",
       "status": "ok",
-      "ageMinutes": 269
+      "ageMinutes": 0
     },
     {
       "id": "backtest",
@@ -268,9 +268,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-13T15:24:26+00:00",
       "status": "ok",
-      "ageMinutes": 3882
+      "ageMinutes": 4128
     }
   ],
-  "triggeredBy": "Continuous Evolution",
-  "runId": "49749962619"
+  "triggeredBy": "Generate Investment Report",
+  "runId": "49793690696"
 }
