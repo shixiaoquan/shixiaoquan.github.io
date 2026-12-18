@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T02:13:21+00:00",
+  "updatedAt": "2026-12-18T02:42:43+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 5,
-    "pipelinesStale": 1,
-    "automation": "1 条流水线过期",
+    "pipelinesHealthy": 4,
+    "pipelinesStale": 2,
+    "automation": "2 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -206,8 +206,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-18T01:34:58+00:00",
-      "status": "ok",
-      "ageMinutes": 38
+      "status": "stale",
+      "ageMinutes": 67
     },
     {
       "id": "macro",
@@ -215,17 +215,17 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-18T01:34:50+00:00",
-      "status": "ok",
-      "ageMinutes": 38
+      "status": "stale",
+      "ageMinutes": 67
     },
     {
       "id": "truth",
       "name": "Truth Social 镜像",
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
-      "updatedAt": "2026-12-17T23:35:21+00:00",
-      "status": "stale",
-      "ageMinutes": 158
+      "updatedAt": "2026-12-18T02:42:40+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "wencai",
@@ -234,7 +234,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-18T02:12:15+00:00",
       "status": "ok",
-      "ageMinutes": 1
+      "ageMinutes": 30
     },
     {
       "id": "reports",
@@ -243,7 +243,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-17T22:59:26+08:00",
       "status": "ok",
-      "ageMinutes": 673
+      "ageMinutes": 703
     },
     {
       "id": "backtest",
@@ -252,9 +252,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-13T15:24:26+00:00",
       "status": "ok",
-      "ageMinutes": 6408
+      "ageMinutes": 6438
     }
   ],
-  "triggeredBy": "Update Wencai Data",
-  "runId": "50207386790"
+  "triggeredBy": "Update Truth Social",
+  "runId": "50211456411"
 }
