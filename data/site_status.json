@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:43:37+00:00",
+  "updatedAt": "2026-12-18T01:34:58+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
@@ -13,8 +13,8 @@
     "strategyVersion": "v1.3.0",
     "strategyName": "三市场趋势策略（强趋势+突破过滤）",
     "masterLearnRevision": 1055,
-    "masterLearnUpdatedAt": "2026-12-17T22:20:26+00:00",
-    "masterAvgWinRate": 28.6,
+    "masterLearnUpdatedAt": "2026-12-18T01:34:36+00:00",
+    "masterAvgWinRate": 26.8,
     "recoHistoryRecords": 80,
     "strategyCatalogCount": 4,
     "currentPaperSystem": "XRPS-X-1.0",
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-17T23:43:37+00:00",
+    "updatedAt": "2026-12-18T01:34:58+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -122,14 +122,6 @@
         "title": "流水线过期 · 宏观与跨资产",
         "reason": "stale",
         "cursorPrompt": "检查工作流 update-market-data.yml 日志与 Secrets。"
-      },
-      {
-        "id": "fix-pipeline-truth",
-        "type": "fix_pipeline",
-        "priority": "high",
-        "title": "流水线过期 · Truth Social 镜像",
-        "reason": "stale",
-        "cursorPrompt": "检查工作流 update-truth-social.yml 日志与 Secrets。"
       },
       {
         "id": "shadow-tracking",
@@ -149,8 +141,8 @@
       }
     ],
     "summary": {
-      "total": 5,
-      "high": 3,
+      "total": 4,
+      "high": 2,
       "topAction": "检查工作流 update-market-data.yml 日志与 Secrets。"
     }
   },
@@ -213,18 +205,18 @@
       "name": "行情·荐股·模拟盘",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-17T22:20:57+00:00",
-      "status": "stale",
-      "ageMinutes": 82
+      "updatedAt": "2026-12-18T01:34:58+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "macro",
       "name": "宏观与跨资产",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-17T22:20:48+00:00",
-      "status": "stale",
-      "ageMinutes": 82
+      "updatedAt": "2026-12-18T01:34:50+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "truth",
@@ -232,8 +224,8 @@
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-17T23:35:21+00:00",
-      "status": "ok",
-      "ageMinutes": 8
+      "status": "stale",
+      "ageMinutes": 119
     },
     {
       "id": "wencai",
@@ -241,8 +233,8 @@
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-17T22:46:18+00:00",
-      "status": "ok",
-      "ageMinutes": 57
+      "status": "stale",
+      "ageMinutes": 168
     },
     {
       "id": "reports",
@@ -251,7 +243,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-17T22:59:26+08:00",
       "status": "ok",
-      "ageMinutes": 524
+      "ageMinutes": 635
     },
     {
       "id": "backtest",
@@ -260,9 +252,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-13T15:24:26+00:00",
       "status": "ok",
-      "ageMinutes": 6259
+      "ageMinutes": 6370
     }
   ],
-  "triggeredBy": "Continuous Evolution",
-  "runId": "50185707773"
+  "triggeredBy": "Update Market Data",
+  "runId": "50202195997"
 }
