@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T21:55:12+00:00",
+  "updatedAt": "2026-12-19T22:59:13+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 4,
-    "pipelinesStale": 2,
-    "automation": "2 条流水线过期",
+    "pipelinesHealthy": 3,
+    "pipelinesStale": 3,
+    "automation": "3 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -215,7 +215,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-18T13:50:31+00:00",
       "status": "stale",
-      "ageMinutes": 1924
+      "ageMinutes": 1988
     },
     {
       "id": "macro",
@@ -224,7 +224,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-18T13:50:22+00:00",
       "status": "stale",
-      "ageMinutes": 1924
+      "ageMinutes": 1988
     },
     {
       "id": "truth",
@@ -232,17 +232,17 @@
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-19T21:55:10+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 64
     },
     {
       "id": "wencai",
       "name": "问财自然语言筛选",
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
-      "updatedAt": "2026-12-19T19:47:27+00:00",
+      "updatedAt": "2026-12-19T22:58:24+00:00",
       "status": "ok",
-      "ageMinutes": 127
+      "ageMinutes": 0
     },
     {
       "id": "reports",
@@ -251,7 +251,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-19T21:59:07+08:00",
       "status": "ok",
-      "ageMinutes": 476
+      "ageMinutes": 540
     },
     {
       "id": "backtest",
@@ -260,9 +260,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-13T15:24:26+00:00",
       "status": "ok",
-      "ageMinutes": 9030
+      "ageMinutes": 9094
     }
   ],
-  "triggeredBy": "Update Truth Social",
-  "runId": "50544552377"
+  "triggeredBy": "Update Wencai Data",
+  "runId": "50550806160"
 }
