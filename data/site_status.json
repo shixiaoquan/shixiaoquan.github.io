@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-21T15:00:14+00:00",
+  "updatedAt": "2026-12-21T15:57:07+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 3,
-    "pipelinesStale": 3,
-    "automation": "3 条流水线过期",
+    "pipelinesHealthy": 5,
+    "pipelinesStale": 1,
+    "automation": "1 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
   "evolution": {
     "strategyVersion": "v1.3.0",
     "strategyName": "三市场趋势策略（强趋势+突破过滤）",
-    "masterLearnRevision": 1058,
-    "masterLearnUpdatedAt": "2026-12-21T06:25:44+00:00",
-    "masterAvgWinRate": 33.9,
+    "masterLearnRevision": 1059,
+    "masterLearnUpdatedAt": "2026-12-21T15:56:44+00:00",
+    "masterAvgWinRate": 35.2,
     "recoHistoryRecords": 80,
     "strategyCatalogCount": 4,
     "currentPaperSystem": "XRPS-X-1.0",
@@ -81,9 +81,9 @@
     "shadowWinRateT5": 44.8,
     "shadowAvgReturnT5": -0.77,
     "shadowMaturedT5": 344,
-    "shadowWeeks": 13.6,
+    "shadowWeeks": 13.9,
     "shadowTradingDays": 80,
-    "shadowAgeDays": 97,
+    "shadowAgeDays": 96,
     "daysUntilFirstMature": 0,
     "attributionStalled": false,
     "shadowReason": "配对归因 52 对 · 影子胜率 30.8% · 均边际 -0.02%",
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-21T09:19:21+00:00",
+    "updatedAt": "2026-12-21T15:57:06+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -164,6 +164,20 @@
   },
   "recentLog": [
     {
+      "at": "2026-12-21T15:56:53+00:00",
+      "type": "master_learn",
+      "revision": 1059,
+      "regime": "risk_on",
+      "notes": {
+        "buffett": "近期表现反馈：roe↓、pe↓、margins↓、debt↓",
+        "lynch": "近期表现反馈：peg↓、earnings↓、revenue↓、sector↓",
+        "templeton": "近期表现反馈：month↓、range↓、pe↓、roe↓",
+        "soros": "近期表现反馈：beta↓",
+        "serenity": "近期表现反馈：momentum↓",
+        "_regime": "市场环境(risk_on)：soros×1.08、lynch×1.06、serenity×1.08、graham×0.94"
+      }
+    },
+    {
       "at": "2026-12-21T06:25:57+00:00",
       "type": "master_learn",
       "revision": 1058,
@@ -217,13 +231,6 @@
       "newItems": 16,
       "avgReturnT5": -0.77,
       "winRateT5": 44.8
-    },
-    {
-      "at": "2026-12-20T07:30:41+00:00",
-      "type": "reco_attribution",
-      "newItems": 40,
-      "avgReturnT5": -0.35,
-      "winRateT5": 49.2
     }
   ],
   "pipelines": [
@@ -232,18 +239,18 @@
       "name": "行情·荐股·模拟盘",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-21T06:26:17+00:00",
-      "status": "stale",
-      "ageMinutes": 513
+      "updatedAt": "2026-12-21T15:57:06+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "macro",
       "name": "宏观与跨资产",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-21T06:26:07+00:00",
-      "status": "stale",
-      "ageMinutes": 514
+      "updatedAt": "2026-12-21T15:56:58+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "truth",
@@ -252,7 +259,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-21T09:38:13+00:00",
       "status": "stale",
-      "ageMinutes": 322
+      "ageMinutes": 378
     },
     {
       "id": "wencai",
@@ -261,7 +268,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-21T14:59:01+00:00",
       "status": "ok",
-      "ageMinutes": 1
+      "ageMinutes": 58
     },
     {
       "id": "reports",
@@ -270,7 +277,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-21T19:19:01+08:00",
       "status": "ok",
-      "ageMinutes": 221
+      "ageMinutes": 278
     },
     {
       "id": "backtest",
@@ -279,9 +286,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-20T07:30:37+00:00",
       "status": "ok",
-      "ageMinutes": 1889
+      "ageMinutes": 1946
     }
   ],
-  "triggeredBy": "Update Wencai Data",
-  "runId": "50828178684"
+  "triggeredBy": "Update Market Data",
+  "runId": "50839829257"
 }
