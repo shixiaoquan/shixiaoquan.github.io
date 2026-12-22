@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T11:28:07+00:00",
+  "updatedAt": "2026-12-22T15:43:46+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 5,
-    "pipelinesStale": 1,
-    "automation": "1 条流水线过期",
+    "pipelinesHealthy": 2,
+    "pipelinesStale": 4,
+    "automation": "4 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -253,8 +253,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-22T10:46:42+00:00",
-      "status": "ok",
-      "ageMinutes": 41
+      "status": "stale",
+      "ageMinutes": 297
     },
     {
       "id": "macro",
@@ -262,8 +262,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-22T10:45:46+00:00",
-      "status": "ok",
-      "ageMinutes": 42
+      "status": "stale",
+      "ageMinutes": 298
     },
     {
       "id": "truth",
@@ -272,7 +272,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-22T08:01:08+00:00",
       "status": "stale",
-      "ageMinutes": 206
+      "ageMinutes": 462
     },
     {
       "id": "wencai",
@@ -280,17 +280,17 @@
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-22T11:27:09+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 256
     },
     {
       "id": "reports",
       "name": "投资决策研报",
       "schedule": "09:00 / 12:00 / 16:00 北京时间",
       "workflow": "generate-investment-report.yml",
-      "updatedAt": "2026-12-22T18:54:05+08:00",
+      "updatedAt": "2026-12-22T23:43:46+08:00",
       "status": "ok",
-      "ageMinutes": 34
+      "ageMinutes": 0
     },
     {
       "id": "backtest",
@@ -299,9 +299,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-20T07:30:37+00:00",
       "status": "ok",
-      "ageMinutes": 3117
+      "ageMinutes": 3373
     }
   ],
-  "triggeredBy": "Update Wencai Data",
-  "runId": "51045529851"
+  "triggeredBy": "Generate Investment Report",
+  "runId": "51099400878"
 }
