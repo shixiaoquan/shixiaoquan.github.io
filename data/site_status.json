@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T15:43:46+00:00",
+  "updatedAt": "2026-12-22T15:49:46+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 2,
-    "pipelinesStale": 4,
-    "automation": "4 条流水线过期",
+    "pipelinesHealthy": 3,
+    "pipelinesStale": 3,
+    "automation": "3 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -254,7 +254,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-22T10:46:42+00:00",
       "status": "stale",
-      "ageMinutes": 297
+      "ageMinutes": 303
     },
     {
       "id": "macro",
@@ -263,16 +263,16 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-22T10:45:46+00:00",
       "status": "stale",
-      "ageMinutes": 298
+      "ageMinutes": 304
     },
     {
       "id": "truth",
       "name": "Truth Social 镜像",
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
-      "updatedAt": "2026-12-22T08:01:08+00:00",
-      "status": "stale",
-      "ageMinutes": 462
+      "updatedAt": "2026-12-22T15:49:44+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "wencai",
@@ -281,7 +281,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-22T11:27:09+00:00",
       "status": "stale",
-      "ageMinutes": 256
+      "ageMinutes": 262
     },
     {
       "id": "reports",
@@ -290,7 +290,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-22T23:43:46+08:00",
       "status": "ok",
-      "ageMinutes": 0
+      "ageMinutes": 6
     },
     {
       "id": "backtest",
@@ -299,9 +299,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-20T07:30:37+00:00",
       "status": "ok",
-      "ageMinutes": 3373
+      "ageMinutes": 3379
     }
   ],
-  "triggeredBy": "Generate Investment Report",
-  "runId": "51099400878"
+  "triggeredBy": "Update Truth Social",
+  "runId": "51100765041"
 }
