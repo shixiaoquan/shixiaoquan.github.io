@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-24T00:49:59+00:00",
+  "updatedAt": "2026-12-24T01:53:51+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 4,
-    "pipelinesStale": 2,
-    "automation": "2 条流水线过期",
+    "pipelinesHealthy": 5,
+    "pipelinesStale": 1,
+    "automation": "1 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
   "evolution": {
     "strategyVersion": "v1.3.0",
     "strategyName": "三市场趋势策略（强趋势+突破过滤）",
-    "masterLearnRevision": 1068,
-    "masterLearnUpdatedAt": "2026-12-23T21:36:41+00:00",
-    "masterAvgWinRate": 40.7,
+    "masterLearnRevision": 1069,
+    "masterLearnUpdatedAt": "2026-12-24T01:52:51+00:00",
+    "masterAvgWinRate": 41.5,
     "recoHistoryRecords": 80,
     "strategyCatalogCount": 4,
     "currentPaperSystem": "XRPS-X-1.0",
@@ -83,7 +83,7 @@
     "shadowMaturedT5": 344,
     "shadowWeeks": 13.9,
     "shadowTradingDays": 80,
-    "shadowAgeDays": 96,
+    "shadowAgeDays": 97,
     "daysUntilFirstMature": 0,
     "attributionStalled": false,
     "shadowReason": "配对归因 52 对 · 影子胜率 30.8% · 均边际 -0.02%",
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-23T23:20:53+00:00",
+    "updatedAt": "2026-12-24T01:53:51+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -163,6 +163,20 @@
     }
   },
   "recentLog": [
+    {
+      "at": "2026-12-24T01:53:04+00:00",
+      "type": "master_learn",
+      "revision": 1069,
+      "regime": "risk_on",
+      "notes": {
+        "buffett": "近期表现反馈：roe↓、pe↓、margins↓、debt↓",
+        "lynch": "近期表现反馈：peg↓、earnings↓、revenue↓、sector↓",
+        "templeton": "近期表现反馈：month↓、range↓、pe↓、roe↓",
+        "soros": "近期表现反馈：beta↓",
+        "serenity": "近期表现反馈：momentum↓",
+        "_regime": "市场环境(risk_on)：soros×1.08、lynch×1.06、serenity×1.08、graham×0.94"
+      }
+    },
     {
       "at": "2026-12-23T21:36:50+00:00",
       "type": "master_learn",
@@ -224,18 +238,6 @@
         "serenity": "近期表现反馈：momentum↓",
         "_regime": "市场环境(risk_off)：graham×1.06、templeton×1.08、buffett×1.04、soros×0.94"
       }
-    },
-    {
-      "at": "2026-12-22T17:43:54+00:00",
-      "type": "master_learn",
-      "revision": 1063,
-      "regime": "neutral",
-      "notes": {
-        "buffett": "近期表现反馈：roe↓、pe↓、margins↓、debt↓",
-        "templeton": "近期表现反馈：month↓、range↓、pe↓、roe↓",
-        "soros": "近期表现反馈：beta↓",
-        "serenity": "近期表现反馈：momentum↓"
-      }
     }
   ],
   "pipelines": [
@@ -244,18 +246,18 @@
       "name": "行情·荐股·模拟盘",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-23T21:37:03+00:00",
-      "status": "stale",
-      "ageMinutes": 192
+      "updatedAt": "2026-12-24T01:53:51+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "macro",
       "name": "宏观与跨资产",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-23T21:36:56+00:00",
-      "status": "stale",
-      "ageMinutes": 193
+      "updatedAt": "2026-12-24T01:53:15+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "truth",
@@ -263,8 +265,8 @@
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-24T00:48:58+00:00",
-      "status": "ok",
-      "ageMinutes": 1
+      "status": "stale",
+      "ageMinutes": 64
     },
     {
       "id": "wencai",
@@ -273,7 +275,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-24T00:13:43+00:00",
       "status": "ok",
-      "ageMinutes": 36
+      "ageMinutes": 100
     },
     {
       "id": "reports",
@@ -282,7 +284,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-23T23:40:00+08:00",
       "status": "ok",
-      "ageMinutes": 549
+      "ageMinutes": 613
     },
     {
       "id": "backtest",
@@ -291,9 +293,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-20T07:30:37+00:00",
       "status": "ok",
-      "ageMinutes": 5359
+      "ageMinutes": 5423
     }
   ],
-  "triggeredBy": "Update Truth Social",
-  "runId": "51476453599"
+  "triggeredBy": "Update Market Data",
+  "runId": "51486287263"
 }
