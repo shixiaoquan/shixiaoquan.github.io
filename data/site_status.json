@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-25T14:58:05+00:00",
+  "updatedAt": "2026-12-25T15:01:19+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 4,
-    "pipelinesStale": 2,
-    "automation": "2 条流水线过期",
+    "pipelinesHealthy": 6,
+    "pipelinesStale": 0,
+    "automation": "持续运行中",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
   "evolution": {
     "strategyVersion": "v1.3.0",
     "strategyName": "三市场趋势策略（强趋势+突破过滤）",
-    "masterLearnRevision": 1074,
-    "masterLearnUpdatedAt": "2026-12-25T07:25:09+00:00",
+    "masterLearnRevision": 1075,
+    "masterLearnUpdatedAt": "2026-12-25T14:59:47+00:00",
     "masterAvgWinRate": 43.9,
     "recoHistoryRecords": 80,
     "strategyCatalogCount": 4,
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-25T14:58:05+00:00",
+    "updatedAt": "2026-12-25T15:01:19+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -122,14 +122,6 @@
         "title": "流水线过期 · 宏观与跨资产",
         "reason": "stale",
         "cursorPrompt": "检查工作流 update-market-data.yml 日志与 Secrets。"
-      },
-      {
-        "id": "fix-pipeline-truth",
-        "type": "fix_pipeline",
-        "priority": "high",
-        "title": "流水线过期 · Truth Social 镜像",
-        "reason": "stale",
-        "cursorPrompt": "检查工作流 update-truth-social.yml 日志与 Secrets。"
       },
       {
         "id": "shadow-tracking",
@@ -149,12 +141,25 @@
       }
     ],
     "summary": {
-      "total": 5,
-      "high": 3,
+      "total": 4,
+      "high": 2,
       "topAction": "检查工作流 update-market-data.yml 日志与 Secrets。"
     }
   },
   "recentLog": [
+    {
+      "at": "2026-12-25T14:59:54+00:00",
+      "type": "master_learn",
+      "revision": 1075,
+      "regime": "neutral",
+      "notes": {
+        "buffett": "近期表现反馈：roe↓、pe↓、margins↓、debt↓",
+        "graham": "近期表现反馈：pb↑",
+        "templeton": "近期表现反馈：month↓、range↓、pe↓、roe↓",
+        "soros": "近期表现反馈：beta↓",
+        "serenity": "近期表现反馈：momentum↓"
+      }
+    },
     {
       "at": "2026-12-25T07:25:19+00:00",
       "type": "master_learn",
@@ -221,20 +226,6 @@
         "serenity": "近期表现反馈：momentum↓",
         "_regime": "市场环境(risk_on)：soros×1.08、lynch×1.06、serenity×1.08、graham×0.94"
       }
-    },
-    {
-      "at": "2026-12-24T01:53:04+00:00",
-      "type": "master_learn",
-      "revision": 1069,
-      "regime": "risk_on",
-      "notes": {
-        "buffett": "近期表现反馈：roe↓、pe↓、margins↓、debt↓",
-        "lynch": "近期表现反馈：peg↓、earnings↓、revenue↓、sector↓",
-        "templeton": "近期表现反馈：month↓、range↓、pe↓、roe↓",
-        "soros": "近期表现反馈：beta↓",
-        "serenity": "近期表现反馈：momentum↓",
-        "_regime": "市场环境(risk_on)：soros×1.08、lynch×1.06、serenity×1.08、graham×0.94"
-      }
     }
   ],
   "pipelines": [
@@ -243,18 +234,18 @@
       "name": "行情·荐股·模拟盘",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-25T07:25:33+00:00",
-      "status": "stale",
-      "ageMinutes": 452
+      "updatedAt": "2026-12-25T15:01:18+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "macro",
       "name": "宏观与跨资产",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-25T07:25:25+00:00",
-      "status": "stale",
-      "ageMinutes": 452
+      "updatedAt": "2026-12-25T15:00:00+00:00",
+      "status": "ok",
+      "ageMinutes": 1
     },
     {
       "id": "truth",
@@ -263,7 +254,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-25T14:20:50+00:00",
       "status": "ok",
-      "ageMinutes": 37
+      "ageMinutes": 40
     },
     {
       "id": "wencai",
@@ -272,7 +263,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-25T13:35:42+00:00",
       "status": "ok",
-      "ageMinutes": 82
+      "ageMinutes": 85
     },
     {
       "id": "reports",
@@ -281,7 +272,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-25T19:12:53+08:00",
       "status": "ok",
-      "ageMinutes": 225
+      "ageMinutes": 228
     },
     {
       "id": "backtest",
@@ -290,9 +281,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-20T07:30:37+00:00",
       "status": "ok",
-      "ageMinutes": 7647
+      "ageMinutes": 7650
     }
   ],
-  "triggeredBy": "Continuous Evolution",
-  "runId": "51803295561"
+  "triggeredBy": "Update Market Data",
+  "runId": "51803483065"
 }
