@@ -1,9 +1,9 @@
 # 投资决策日报 · 收盘前瞻
 
-**2026年12月25日 19:12（北京时间）** · 午后至收盘策略 · 隔夜风险预案
+**2026年12月25日 23:37（北京时间）** · 午后至收盘策略 · 隔夜风险预案
 
 > 数据来源：Yahoo Finance · Frankfurter(ECB) · FRED · Finnhub · 同花顺问财 · 量化策略引擎  
-> 行情更新：2026-12-25 15:25 · 宏观：2026-12-25 15:25 · 问财：2026-12-25 13:50
+> 行情更新：2026-12-25 22:59 · 宏观：2026-12-25 23:00 · 问财：2026-12-25 21:35
 
 ---
 
@@ -45,24 +45,14 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 - **VIX** 14.8（normal）
 - **美10Y收益率** 5.03%
-- **10Y-2Y 利差（FRED）** 0.19%（偏窄）
-- **USDCNH** 6.6900（日 —）
+- **USDCNH** 6.6800（日 —）
 - **美股行业**：通信 领涨，科技 靠后
 
 **FRED 官方序列**
-- 美10年期国债收益率：5.02（变动 0.00%，2026-12-22）
-- 10Y-2Y 利差：0.19（变动 +11.76%，2026-12-24）
 - 联邦基金利率：3.88（变动 0.00%，2026-11-01）
 - 美国失业率：4.0（变动 -2.44%，2026-11-01）
 - 美元/人民币(官方)：6.703（变动 -0.03%，2026-12-18）
 - 美国CPI指数：337.2（变动 +1.39%，2026-11-01）
-
-**Finnhub 宏观要闻**
-- [Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5)（Reuters）
-- [Five killed in Iraq militia incident, cause disputed - Reuters](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ?oc=5)（Reuters）
-- [UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)（CNBC）
-- [EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5)（Reuters）
-- [Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5)（Reuters）
 
 **财报日历（关注标的）**
 - **NBH** 2027-01-01  · EPS预期 —
@@ -73,7 +63,6 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 - **NIPG** 2026-12-30  · EPS预期 —
 - 美股行业轮动：通信 领涨（+1.21%），科技 靠后。
 - 黄金强、原油弱 — 偏避险/衰退交易特征。
-- FRED：10Y-2Y 利差偏窄，宏观流动性预期趋紧。
 
 *数据源：Yahoo Finance、Frankfurter (ECB)、FRED (St. Louis Fed)、Finnhub*
 
@@ -135,9 +124,9 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 ## 四、投资大师风格荐股
 
-基于候选池基本面与价格特征，模拟 **7** 位投资大师选股框架（v1.2.1074）。
+基于候选池基本面与价格特征，模拟 **7** 位投资大师选股框架（v1.2.1075）。
 
-*在线学习：市场环境 neutral · 修订 r1074*
+*在线学习：市场环境 neutral · 修订 r1075*
 
 
 ### 沃伦·巴菲特 · 价值投资
@@ -157,11 +146,11 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 *安全边际是投资核心：在价格显著低于内在价值时分批买入，分散持有。*
 
-- **中国平安**（A股）| 匹配 98.9 | 符合风格 · 建议关注 | PE 11.0 · ROE 8.6%
+- **中国平安**（A股）| 匹配 99.0 | 符合风格 · 建议关注 | PE 11.0 · ROE 8.6%
 
   - PE 11.01 — 深度价值区间，安全边际充足；PB 0.95 — 资产折价，经典格雷厄姆信号
 
-- **招商银行**（A股）| 匹配 87.6 | 符合风格 · 建议关注 | PE 7.5 · PEG 2.36 · ROE 11.5%
+- **招商银行**（A股）| 匹配 87.7 | 符合风格 · 建议关注 | PE 7.5 · PEG 2.36 · ROE 11.5%
 
   - PE 7.55 — 深度价值区间，安全边际充足；PB 0.94 — 资产折价，经典格雷厄姆信号
 
