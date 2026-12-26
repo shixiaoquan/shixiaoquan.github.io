@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T07:34:41+00:00",
+  "updatedAt": "2026-12-26T10:41:59+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 3,
-    "pipelinesStale": 3,
-    "automation": "3 条流水线过期",
+    "pipelinesHealthy": 2,
+    "pipelinesStale": 4,
+    "automation": "4 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -244,7 +244,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-25T15:01:18+00:00",
       "status": "stale",
-      "ageMinutes": 993
+      "ageMinutes": 1180
     },
     {
       "id": "macro",
@@ -253,7 +253,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-25T15:00:00+00:00",
       "status": "stale",
-      "ageMinutes": 994
+      "ageMinutes": 1181
     },
     {
       "id": "truth",
@@ -262,7 +262,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-26T04:56:05+00:00",
       "status": "stale",
-      "ageMinutes": 158
+      "ageMinutes": 345
     },
     {
       "id": "wencai",
@@ -270,17 +270,17 @@
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-26T05:43:47+00:00",
-      "status": "ok",
-      "ageMinutes": 110
+      "status": "stale",
+      "ageMinutes": 298
     },
     {
       "id": "reports",
       "name": "投资决策研报",
       "schedule": "09:00 / 12:00 / 16:00 北京时间",
       "workflow": "generate-investment-report.yml",
-      "updatedAt": "2026-12-26T15:07:50+08:00",
+      "updatedAt": "2026-12-26T18:41:59+08:00",
       "status": "ok",
-      "ageMinutes": 26
+      "ageMinutes": 0
     },
     {
       "id": "backtest",
@@ -289,9 +289,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-20T07:30:37+00:00",
       "status": "ok",
-      "ageMinutes": 8644
+      "ageMinutes": 8831
     }
   ],
-  "triggeredBy": "Continuous Evolution",
-  "runId": "51916177834"
+  "triggeredBy": "Generate Investment Report",
+  "runId": "51936154929"
 }
