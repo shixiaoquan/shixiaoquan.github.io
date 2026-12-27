@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:59:39+00:00",
+  "updatedAt": "2026-12-27T07:43:21+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-27T06:12:17+00:00",
+    "updatedAt": "2026-12-27T07:43:21+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -124,12 +124,12 @@
         "cursorPrompt": "检查工作流 update-market-data.yml 日志与 Secrets。"
       },
       {
-        "id": "fix-pipeline-truth",
+        "id": "fix-pipeline-wencai",
         "type": "fix_pipeline",
         "priority": "high",
-        "title": "流水线过期 · Truth Social 镜像",
+        "title": "流水线过期 · 问财自然语言筛选",
         "reason": "stale",
-        "cursorPrompt": "检查工作流 update-truth-social.yml 日志与 Secrets。"
+        "cursorPrompt": "检查工作流 update-wencai-data.yml 日志与 Secrets。"
       },
       {
         "id": "shadow-tracking",
@@ -244,7 +244,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-25T15:01:18+00:00",
       "status": "stale",
-      "ageMinutes": 2398
+      "ageMinutes": 2442
     },
     {
       "id": "macro",
@@ -253,7 +253,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-25T15:00:00+00:00",
       "status": "stale",
-      "ageMinutes": 2399
+      "ageMinutes": 2443
     },
     {
       "id": "truth",
@@ -262,7 +262,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-27T05:45:28+00:00",
       "status": "stale",
-      "ageMinutes": 74
+      "ageMinutes": 117
     },
     {
       "id": "wencai",
@@ -271,7 +271,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-27T01:26:55+00:00",
       "status": "stale",
-      "ageMinutes": 332
+      "ageMinutes": 376
     },
     {
       "id": "reports",
@@ -280,7 +280,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-27T14:59:39+08:00",
       "status": "ok",
-      "ageMinutes": 0
+      "ageMinutes": 43
     },
     {
       "id": "backtest",
@@ -289,9 +289,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-20T07:30:37+00:00",
       "status": "ok",
-      "ageMinutes": 10049
+      "ageMinutes": 10092
     }
   ],
-  "triggeredBy": "Generate Investment Report",
-  "runId": "52072070288"
+  "triggeredBy": "Update Market Data",
+  "runId": "52076652875"
 }
