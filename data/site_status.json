@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T23:04:01+00:00",
+  "updatedAt": "2026-12-28T00:59:39+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 6,
-    "pipelinesStale": 0,
-    "automation": "持续运行中",
+    "pipelinesHealthy": 3,
+    "pipelinesStale": 3,
+    "automation": "3 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -223,8 +223,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-27T22:56:04+00:00",
-      "status": "ok",
-      "ageMinutes": 7
+      "status": "stale",
+      "ageMinutes": 123
     },
     {
       "id": "macro",
@@ -232,8 +232,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-27T22:55:56+00:00",
-      "status": "ok",
-      "ageMinutes": 8
+      "status": "stale",
+      "ageMinutes": 123
     },
     {
       "id": "truth",
@@ -241,17 +241,17 @@
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-27T22:09:17+00:00",
-      "status": "ok",
-      "ageMinutes": 54
+      "status": "stale",
+      "ageMinutes": 170
     },
     {
       "id": "wencai",
       "name": "问财自然语言筛选",
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
-      "updatedAt": "2026-12-27T20:36:55+00:00",
+      "updatedAt": "2026-12-28T00:58:38+00:00",
       "status": "ok",
-      "ageMinutes": 147
+      "ageMinutes": 1
     },
     {
       "id": "reports",
@@ -260,7 +260,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-27T23:14:24+08:00",
       "status": "ok",
-      "ageMinutes": 469
+      "ageMinutes": 585
     },
     {
       "id": "backtest",
@@ -269,9 +269,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-27T08:04:42+00:00",
       "status": "ok",
-      "ageMinutes": 899
+      "ageMinutes": 1014
     }
   ],
-  "triggeredBy": "Continuous Evolution",
-  "runId": "52185293158"
+  "triggeredBy": "Update Wencai Data",
+  "runId": "52198723848"
 }
