@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T02:40:04+00:00",
+  "updatedAt": "2026-12-28T10:23:28+00:00",
   "recommendations": {
     "strategy": "v1.3.0 强趋势+突破过滤（各市场 1 只）：Regime 过滤 + 仅突破买入；≥72 突破分、≥65 观察。24h 粘性换仓、止损 ATR、盈亏比 1:3.0。",
-    "marketScan": "A股最高 绿的谐波(79.0分) · 港股最高 京东集团(61.6分) · 美股最高 亚马逊(64.6分)",
+    "marketScan": "A股最高 绿的谐波(78.1分) · 港股最高 京东集团(66.9分) · 美股最高 亚马逊(64.6分)",
     "disclaimer": "战术实验策略，仅供研究；非 XRPS 战役持仓。请分散配置、严格执行止损。",
     "picks": [
       {
@@ -11,28 +11,28 @@
         "market": "A股",
         "sector": "精密减速器",
         "currency": "CNY",
-        "price": 329.7,
-        "score": 79.0,
+        "price": 323.37,
+        "score": 78.1,
         "signal": "watch",
         "signalLabel": "弱信号观察",
-        "rsi": 61.4,
-        "monthChangePct": 25.84,
-        "relativeStrength": 23.61,
+        "rsi": 59.6,
+        "monthChangePct": 23.42,
+        "relativeStrength": 21.21,
         "reasons": [
           "价格站上 20 日均线",
           "价格站上 60 日均线",
           "均线多头排列"
         ],
         "plan": {
-          "entry": "现价 329.70 轻仓试探；回踩 20 日均线 297.23 或 291.28 附近分批加仓",
-          "stopLoss": "跌破 280.21（约 -15.0%，2.5 倍 ATR）坚决止损",
-          "target": "第一目标 507.87（盈亏比 1:3.0），可分批止盈",
-          "position": "A股标的建议仓位 ≤ 总资金 13.3%（单笔风险 2.0%）；三市场分散配置"
+          "entry": "现价 323.37 轻仓试探；回踩 20 日均线 296.91 或 290.97 附近分批加仓",
+          "stopLoss": "跌破 273.88（约 -15.3%，2.5 倍 ATR）坚决止损",
+          "target": "第一目标 501.54（盈亏比 1:3.0），可分批止盈",
+          "position": "A股标的建议仓位 ≤ 总资金 13.1%（单笔风险 2.0%）；三市场分散配置"
         },
-        "stopLossPrice": 280.21,
-        "targetPrice": 507.87,
-        "distToStopPct": 15.0,
-        "distToTargetPct": 54.0,
+        "stopLossPrice": 273.88,
+        "targetPrice": 501.54,
+        "distToStopPct": 15.3,
+        "distToTargetPct": 55.1,
         "regimeOk": false,
         "breakout": false,
         "breakoutLevel": 339.8,
@@ -50,6 +50,58 @@
           "masters": {
             "score": 48.6,
             "note": "大师共识 2/7"
+          },
+          "truth": {
+            "score": 50,
+            "note": "舆情热度 0"
+          }
+        }
+      },
+      {
+        "symbol": "9618.HK",
+        "name": "京东集团",
+        "market": "港股",
+        "sector": "电商",
+        "currency": "HKD",
+        "price": 108.0,
+        "score": 66.9,
+        "signal": "watch",
+        "signalLabel": "弱信号观察",
+        "rsi": 59.5,
+        "monthChangePct": 7.14,
+        "relativeStrength": 5.24,
+        "reasons": [
+          "价格站上 20 日均线",
+          "价格站上 60 日均线",
+          "均线多头排列"
+        ],
+        "plan": {
+          "entry": "现价 108.00 轻仓试探；回踩 20 日均线 104.12 或 102.04 附近分批加仓",
+          "stopLoss": "跌破 101.80（约 -5.7%，2.5 倍 ATR）坚决止损",
+          "target": "第一目标 130.31（盈亏比 1:3.0），可分批止盈",
+          "position": "港股标的建议仓位 ≤ 总资金 25%（单笔风险 2.0%）；三市场分散配置"
+        },
+        "stopLossPrice": 101.8,
+        "targetPrice": 130.31,
+        "distToStopPct": 5.7,
+        "distToTargetPct": 20.7,
+        "regimeOk": false,
+        "breakout": false,
+        "breakoutLevel": 114.9,
+        "decisionScore": 51.5,
+        "decisionLabel": "中",
+        "decisionComponents": {
+          "macro": {
+            "score": 63.0,
+            "note": "市场震荡"
+          },
+          "wencai": {
+            "score": 55.0,
+            "note": "问财震荡"
+          },
+          "masters": {
+            "score": 40.0,
+            "note": "大师共识 0/7"
           },
           "truth": {
             "score": 50,
@@ -108,58 +160,6 @@
             "note": "舆情热度 0"
           }
         }
-      },
-      {
-        "symbol": "9618.HK",
-        "name": "京东集团",
-        "market": "港股",
-        "sector": "电商",
-        "currency": "HKD",
-        "price": 107.8,
-        "score": 61.6,
-        "signal": "watch",
-        "signalLabel": "弱信号观察",
-        "rsi": 59.1,
-        "monthChangePct": 6.94,
-        "relativeStrength": 4.55,
-        "reasons": [
-          "价格站上 20 日均线",
-          "价格站上 60 日均线",
-          "均线多头排列"
-        ],
-        "plan": {
-          "entry": "现价 107.80 轻仓试探；回踩 20 日均线 104.11 或 102.03 附近分批加仓",
-          "stopLoss": "跌破 101.60（约 -5.8%，2.5 倍 ATR）坚决止损",
-          "target": "第一目标 130.11（盈亏比 1:3.0），可分批止盈",
-          "position": "港股标的建议仓位 ≤ 总资金 25%（单笔风险 2.0%）；三市场分散配置"
-        },
-        "stopLossPrice": 101.6,
-        "targetPrice": 130.11,
-        "distToStopPct": 5.8,
-        "distToTargetPct": 20.7,
-        "regimeOk": false,
-        "breakout": false,
-        "breakoutLevel": 114.9,
-        "decisionScore": 51.5,
-        "decisionLabel": "中",
-        "decisionComponents": {
-          "macro": {
-            "score": 63.0,
-            "note": "市场震荡"
-          },
-          "wencai": {
-            "score": 55.0,
-            "note": "问财震荡"
-          },
-          "masters": {
-            "score": 40.0,
-            "note": "大师共识 0/7"
-          },
-          "truth": {
-            "score": 50,
-            "note": "舆情热度 0"
-          }
-        }
       }
     ],
     "candidateScan": [
@@ -167,16 +167,31 @@
         "symbol": "688017.SS",
         "name": "绿的谐波",
         "market": "A股",
-        "score": 79.0,
+        "score": 78.1,
         "signal": "hold",
         "signalLabel": "暂不参与",
-        "price": 329.7,
-        "rsi": 61.4,
-        "relativeStrength": 23.61,
+        "price": 323.37,
+        "rsi": 59.6,
+        "relativeStrength": 21.21,
         "regimeOk": false,
         "breakout": false,
-        "distToStopPct": 15.0,
-        "distToTargetPct": 54.0
+        "distToStopPct": 15.3,
+        "distToTargetPct": 55.1
+      },
+      {
+        "symbol": "9618.HK",
+        "name": "京东集团",
+        "market": "港股",
+        "score": 66.9,
+        "signal": "hold",
+        "signalLabel": "暂不参与",
+        "price": 108.0,
+        "rsi": 59.5,
+        "relativeStrength": 5.24,
+        "regimeOk": false,
+        "breakout": false,
+        "distToStopPct": 5.7,
+        "distToTargetPct": 20.7
       },
       {
         "symbol": "AMZN",
@@ -194,21 +209,6 @@
         "distToTargetPct": 20.1
       },
       {
-        "symbol": "9618.HK",
-        "name": "京东集团",
-        "market": "港股",
-        "score": 61.6,
-        "signal": "hold",
-        "signalLabel": "暂不参与",
-        "price": 107.8,
-        "rsi": 59.1,
-        "relativeStrength": 4.55,
-        "regimeOk": false,
-        "breakout": false,
-        "distToStopPct": 5.8,
-        "distToTargetPct": 20.7
-      },
-      {
         "symbol": "META",
         "name": "Meta",
         "market": "美股",
@@ -224,34 +224,34 @@
         "distToTargetPct": 29.4
       },
       {
-        "symbol": "600519.SS",
-        "name": "贵州茅台",
-        "market": "A股",
-        "score": 57.8,
-        "signal": "hold",
-        "signalLabel": "暂不参与",
-        "price": 1523.37,
-        "rsi": 61.1,
-        "relativeStrength": 3.02,
-        "regimeOk": false,
-        "breakout": false,
-        "distToStopPct": 4.4,
-        "distToTargetPct": 16.0
-      },
-      {
         "symbol": "600036.SS",
         "name": "招商银行",
         "market": "A股",
-        "score": 52.4,
+        "score": 53.2,
         "signal": "hold",
         "signalLabel": "暂不参与",
-        "price": 44.01,
-        "rsi": 63.0,
-        "relativeStrength": 1.13,
+        "price": 44.22,
+        "rsi": 65.2,
+        "relativeStrength": 1.64,
         "regimeOk": false,
         "breakout": false,
         "distToStopPct": 3.6,
-        "distToTargetPct": 12.9
+        "distToTargetPct": 13.0
+      },
+      {
+        "symbol": "600519.SS",
+        "name": "贵州茅台",
+        "market": "A股",
+        "score": 51.4,
+        "signal": "hold",
+        "signalLabel": "暂不参与",
+        "price": 1528.0,
+        "rsi": 62.6,
+        "relativeStrength": 3.36,
+        "regimeOk": false,
+        "breakout": false,
+        "distToStopPct": 4.5,
+        "distToTargetPct": 16.1
       },
       {
         "symbol": "3690.HK",
@@ -260,13 +260,13 @@
         "score": 50.0,
         "signal": "hold",
         "signalLabel": "暂不参与",
-        "price": 69.4,
-        "rsi": 50.7,
-        "relativeStrength": 8.3,
+        "price": 69.8,
+        "rsi": 51.7,
+        "relativeStrength": 9.42,
         "regimeOk": false,
         "breakout": false,
         "distToStopPct": 8.8,
-        "distToTargetPct": 31.6
+        "distToTargetPct": 31.7
       },
       {
         "symbol": "AMD",
@@ -287,16 +287,16 @@
         "symbol": "601318.SS",
         "name": "中国平安",
         "market": "A股",
-        "score": 41.8,
+        "score": 42.1,
         "signal": "hold",
         "signalLabel": "暂不参与",
-        "price": 54.91,
-        "rsi": 54.0,
-        "relativeStrength": -2.41,
+        "price": 55.1,
+        "rsi": 55.5,
+        "relativeStrength": -2.05,
         "regimeOk": false,
         "breakout": false,
         "distToStopPct": 3.9,
-        "distToTargetPct": 13.9
+        "distToTargetPct": 14.0
       },
       {
         "symbol": "GOOGL",
@@ -314,19 +314,34 @@
         "distToTargetPct": 24.9
       },
       {
-        "symbol": "0700.HK",
-        "name": "腾讯控股",
-        "market": "港股",
-        "score": 39.8,
+        "symbol": "000858.SZ",
+        "name": "五粮液",
+        "market": "A股",
+        "score": 35.6,
         "signal": "hold",
         "signalLabel": "暂不参与",
-        "price": 354.6,
-        "rsi": 49.4,
-        "relativeStrength": 1.6,
+        "price": 74.97,
+        "rsi": 47.9,
+        "relativeStrength": 1.13,
         "regimeOk": false,
         "breakout": false,
-        "distToStopPct": 6.5,
-        "distToTargetPct": 23.6
+        "distToStopPct": 5.2,
+        "distToTargetPct": 18.9
+      },
+      {
+        "symbol": "9992.HK",
+        "name": "泡泡玛特",
+        "market": "港股",
+        "score": 35.1,
+        "signal": "hold",
+        "signalLabel": "暂不参与",
+        "price": 138.2,
+        "rsi": 49.8,
+        "relativeStrength": -1.83,
+        "regimeOk": false,
+        "breakout": false,
+        "distToStopPct": 7.7,
+        "distToTargetPct": 27.6
       },
       {
         "symbol": "AAPL",
@@ -344,34 +359,19 @@
         "distToTargetPct": 16.8
       },
       {
-        "symbol": "9992.HK",
-        "name": "泡泡玛特",
+        "symbol": "0700.HK",
+        "name": "腾讯控股",
         "market": "港股",
-        "score": 30.0,
+        "score": 33.8,
         "signal": "hold",
         "signalLabel": "暂不参与",
-        "price": 139.3,
-        "rsi": 51.7,
-        "relativeStrength": -1.52,
+        "price": 351.8,
+        "rsi": 47.7,
+        "relativeStrength": 1.27,
         "regimeOk": false,
         "breakout": false,
-        "distToStopPct": 7.4,
-        "distToTargetPct": 26.6
-      },
-      {
-        "symbol": "000858.SZ",
-        "name": "五粮液",
-        "market": "A股",
-        "score": 29.6,
-        "signal": "hold",
-        "signalLabel": "暂不参与",
-        "price": 74.5,
-        "rsi": 45.9,
-        "relativeStrength": 0.46,
-        "regimeOk": false,
-        "breakout": false,
-        "distToStopPct": 5.3,
-        "distToTargetPct": 19.0
+        "distToStopPct": 6.7,
+        "distToTargetPct": 24.0
       },
       {
         "symbol": "MSFT",
@@ -389,19 +389,19 @@
         "distToTargetPct": 25.9
       },
       {
-        "symbol": "9988.HK",
-        "name": "阿里巴巴",
-        "market": "港股",
-        "score": 16.0,
+        "symbol": "300750.SZ",
+        "name": "宁德时代",
+        "market": "A股",
+        "score": 15.0,
         "signal": "hold",
         "signalLabel": "暂不参与",
-        "price": 82.3,
-        "rsi": 41.3,
-        "relativeStrength": -2.63,
+        "price": 208.88,
+        "rsi": 43.1,
+        "relativeStrength": -5.46,
         "regimeOk": false,
         "breakout": false,
-        "distToStopPct": 7.4,
-        "distToTargetPct": 26.8
+        "distToStopPct": 6.3,
+        "distToTargetPct": 22.5
       },
       {
         "symbol": "NVDA",
@@ -419,49 +419,19 @@
         "distToTargetPct": 44.8
       },
       {
-        "symbol": "1810.HK",
-        "name": "小米集团",
-        "market": "港股",
-        "score": 7.0,
-        "signal": "hold",
-        "signalLabel": "暂不参与",
-        "price": 24.06,
-        "rsi": 40.4,
-        "relativeStrength": -11.94,
-        "regimeOk": false,
-        "breakout": false,
-        "distToStopPct": 7.9,
-        "distToTargetPct": 28.3
-      },
-      {
-        "symbol": "300750.SZ",
-        "name": "宁德时代",
-        "market": "A股",
-        "score": 0.0,
-        "signal": "hold",
-        "signalLabel": "暂不参与",
-        "price": 206.38,
-        "rsi": 39.6,
-        "relativeStrength": -6.64,
-        "regimeOk": false,
-        "breakout": false,
-        "distToStopPct": 6.3,
-        "distToTargetPct": 22.6
-      },
-      {
         "symbol": "688981.SS",
         "name": "中芯国际",
         "market": "A股",
         "score": 0,
         "signal": "hold",
         "signalLabel": "暂不参与",
-        "price": 111.34,
-        "rsi": 39.7,
-        "relativeStrength": -19.4,
+        "price": 109.55,
+        "rsi": 38.0,
+        "relativeStrength": -20.71,
         "regimeOk": false,
         "breakout": false,
-        "distToStopPct": 9.6,
-        "distToTargetPct": 34.5
+        "distToStopPct": 10.0,
+        "distToTargetPct": 36.0
       },
       {
         "symbol": "300308.SZ",
@@ -470,27 +440,58 @@
         "score": 0,
         "signal": "hold",
         "signalLabel": "暂不参与",
-        "price": 375.02,
-        "rsi": 37.2,
-        "relativeStrength": -29.57,
+        "price": 369.02,
+        "rsi": 35.7,
+        "relativeStrength": -30.72,
         "regimeOk": false,
         "breakout": false,
-        "distToStopPct": 16.0,
-        "distToTargetPct": 57.6
+        "distToStopPct": 16.5,
+        "distToTargetPct": 59.3
+      },
+      {
+        "symbol": "9988.HK",
+        "name": "阿里巴巴",
+        "market": "港股",
+        "score": 0.0,
+        "signal": "hold",
+        "signalLabel": "暂不参与",
+        "price": 81.2,
+        "rsi": 39.3,
+        "relativeStrength": -3.48,
+        "regimeOk": false,
+        "breakout": false,
+        "distToStopPct": 7.7,
+        "distToTargetPct": 27.7
+      },
+      {
+        "symbol": "1810.HK",
+        "name": "小米集团",
+        "market": "港股",
+        "score": 0.0,
+        "signal": "hold",
+        "signalLabel": "暂不参与",
+        "price": 23.94,
+        "rsi": 39.8,
+        "relativeStrength": -11.9,
+        "regimeOk": false,
+        "breakout": false,
+        "distToStopPct": 8.0,
+        "distToTargetPct": 28.9
       }
     ]
   },
   "masterRecommendations": {
-    "version": "v1.2.1078",
-    "strategy": "v1.2.1078 投资大师风格荐股（在线学习）：每次数据更新根据历史荐股表现与市场环境微调 7 位大师因子权重；当前市场环境 neutral。",
+    "version": "v1.2.1079",
+    "strategy": "v1.2.1079 投资大师风格荐股（在线学习）：每次数据更新根据历史荐股表现与市场环境微调 7 位大师因子权重；当前市场环境 neutral。",
     "disclaimer": "大师风格荐股为规则化模拟，非真实人物操作建议；权重学习基于历史快照与公开行情，样本不足时变化极小；Serenity 相关内容为对其公开框架的量化近似，勿当作 X 账号买卖信号；仅供研究，不构成投资建议。",
     "learning": {
-      "revision": 1078,
+      "revision": 1079,
       "regime": "neutral",
-      "updatedAt": "2026-12-28T02:40:04+00:00",
-      "lastUpgrade": "2026-12-28T02:40:04+00:00",
+      "updatedAt": "2026-12-28T10:23:28+00:00",
+      "lastUpgrade": "2026-12-28T10:23:28+00:00",
       "notes": {
         "buffett": "近期表现反馈：roe↓、pe↓、margins↓、debt↓",
+        "graham": "近期表现反馈：pb↑",
         "templeton": "近期表现反馈：month↓、range↓、pe↓、roe↓",
         "soros": "近期表现反馈：beta↓",
         "serenity": "近期表现反馈：momentum↓"
@@ -518,40 +519,40 @@
             "market": "港股",
             "sector": "互联网",
             "currency": "HKD",
-            "price": 354.6,
+            "price": 351.8,
             "matchScore": 100.0,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
             "reasons": [
               "ROE 18.89% — 盈利能力稳健",
-              "PE 12.48 — 估值在能力圈合理区间",
+              "PE 12.38 — 估值在能力圈合理区间",
               "净利率 29.39% — 业务具备定价权",
               "负债率可控，财务风险较低"
             ],
             "factors": {
-              "roe": 10.77,
-              "pe": 12.92,
-              "margins": 7.97,
-              "debt": 6.46,
-              "trend": 10.79,
-              "mcap": 4.31
+              "roe": 10.51,
+              "pe": 12.61,
+              "margins": 7.75,
+              "debt": 6.31,
+              "trend": 10.53,
+              "mcap": 4.2
             },
             "plan": {
-              "entry": "围绕 354.6 HKD 分批建仓，优先在回调至年线附近加仓；不追短线热点。",
+              "entry": "围绕 351.8 HKD 分批建仓，优先在回调至年线附近加仓；不追短线热点。",
               "holding": "持有期 3–10 年+；关注 ROE 与护城河是否恶化。",
               "risk": "基本面永久性损伤时退出；不因正常波动止损。",
               "position": "单大师风格内建议 1–2 只核心标的；与战术策略、XRPS 战役仓独立配置。"
             },
             "metrics": {
-              "pe": 12.48,
-              "pb": 2.24,
+              "pe": 12.38,
+              "pb": 2.23,
               "roe": 18.89,
-              "peg": 4.99,
+              "peg": 4.95,
               "earningsGrowth": 2.5,
               "profitMargins": 29.39,
-              "monthChangePct": 3.99,
-              "relativeStrength": 2.78,
-              "rangePosition": 0.07
+              "monthChangePct": 3.17,
+              "relativeStrength": 2.47,
+              "rangePosition": 0.06
             }
           },
           {
@@ -560,51 +561,51 @@
             "market": "A股",
             "sector": "光模块",
             "currency": "CNY",
-            "price": 375.02,
+            "price": 369.02,
             "matchScore": 100.0,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
             "reasons": [
               "ROE 44.15% — 资本回报优秀，符合巴菲特护城河标准",
-              "PE 16.35 — 估值在能力圈合理区间",
+              "PE 16.08 — 估值在能力圈合理区间",
               "净利率 31.29% — 业务具备定价权",
               "负债率可控，财务风险较低"
             ],
             "factors": {
-              "roe": 19.39,
-              "pe": 12.92,
-              "margins": 7.97,
-              "debt": 6.46,
-              "trend": 10.79,
-              "mcap": 4.31
+              "roe": 18.92,
+              "pe": 12.61,
+              "margins": 7.75,
+              "debt": 6.31,
+              "trend": 10.53,
+              "mcap": 4.2
             },
             "plan": {
-              "entry": "围绕 375.02 CNY 分批建仓，优先在回调至年线附近加仓；不追短线热点。",
+              "entry": "围绕 369.02 CNY 分批建仓，优先在回调至年线附近加仓；不追短线热点。",
               "holding": "持有期 3–10 年+；关注 ROE 与护城河是否恶化。",
               "risk": "基本面永久性损伤时退出；不因正常波动止损。",
               "position": "单大师风格内建议 1–2 只核心标的；与战术策略、XRPS 战役仓独立配置。"
             },
             "metrics": {
-              "pe": 16.35,
-              "pb": 4.68,
+              "pe": 16.08,
+              "pb": 4.61,
               "roe": 44.15,
-              "peg": 9.79,
+              "peg": 9.63,
               "earningsGrowth": 1.67,
               "profitMargins": 31.29,
-              "monthChangePct": -27.34,
-              "relativeStrength": -25.9,
-              "rangePosition": 0.02
+              "monthChangePct": -28.51,
+              "relativeStrength": -27.05,
+              "rangePosition": 0.01
             }
           }
         ],
         "learning": {
-          "revision": 1078,
+          "revision": 1079,
           "regime": "neutral",
-          "samples": 598,
-          "winRate": 11.7,
-          "avgReturnPct": -10.42,
+          "samples": 596,
+          "winRate": 10.4,
+          "avgReturnPct": -11.08,
           "upgradeNote": "近期表现反馈：roe↓、pe↓、margins↓、debt↓",
-          "lastUpgrade": "2026-12-28T02:40:04+00:00"
+          "lastUpgrade": "2026-12-28T10:23:28+00:00"
         }
       },
       {
@@ -628,37 +629,37 @@
             "market": "A股",
             "sector": "保险",
             "currency": "CNY",
-            "price": 54.91,
-            "matchScore": 99.0,
+            "price": 55.1,
+            "matchScore": 99.2,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
             "reasons": [
-              "PE 11.0 — 深度价值区间，安全边际充足",
-              "PB 0.95 — 资产折价，经典格雷厄姆信号",
+              "PE 11.04 — 深度价值区间，安全边际充足",
+              "PB 0.96 — 资产折价，经典格雷厄姆信号",
               "价格处于 52 周区间下沿 — 悲观定价带来安全边际",
               "股息率 4.97% — 提供下行保护垫"
             ],
             "factors": {
               "pe": 20.72,
-              "pb": 17.32,
+              "pb": 17.5,
               "range": 11.3,
               "dividend": 4.71
             },
             "plan": {
-              "entry": "仅在 54.91 附近或更低、且 PE/PB 维持低位时分批买入；拒绝「便宜但坏」的公司。",
+              "entry": "仅在 55.1 附近或更低、且 PE/PB 维持低位时分批买入；拒绝「便宜但坏」的公司。",
               "holding": "持有至估值修复至合理区间（1–3 年）。",
               "risk": "负债恶化或盈利持续下滑时减仓；分散持有降低单一风险。",
               "position": "单大师风格内建议 1–2 只核心标的；与战术策略、XRPS 战役仓独立配置。"
             },
             "metrics": {
-              "pe": 11.0,
-              "pb": 0.95,
+              "pe": 11.04,
+              "pb": 0.96,
               "roe": 8.55,
               "peg": null,
               "earningsGrowth": -93.5,
               "profitMargins": 10.9,
-              "monthChangePct": -0.18,
-              "relativeStrength": 1.26,
+              "monthChangePct": 0.16,
+              "relativeStrength": 1.62,
               "rangePosition": 0.29
             }
           },
@@ -668,47 +669,47 @@
             "market": "A股",
             "sector": "银行",
             "currency": "CNY",
-            "price": 44.01,
-            "matchScore": 87.7,
+            "price": 44.22,
+            "matchScore": 87.9,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
             "reasons": [
-              "PE 7.53 — 深度价值区间，安全边际充足",
+              "PE 7.57 — 深度价值区间，安全边际充足",
               "PB 0.94 — 资产折价，经典格雷厄姆信号",
               "股息率 4.57% — 提供下行保护垫"
             ],
             "factors": {
               "pe": 20.72,
-              "pb": 17.32,
+              "pb": 17.5,
               "dividend": 4.71
             },
             "plan": {
-              "entry": "仅在 44.01 附近或更低、且 PE/PB 维持低位时分批买入；拒绝「便宜但坏」的公司。",
+              "entry": "仅在 44.22 附近或更低、且 PE/PB 维持低位时分批买入；拒绝「便宜但坏」的公司。",
               "holding": "持有至估值修复至合理区间（1–3 年）。",
               "risk": "负债恶化或盈利持续下滑时减仓；分散持有降低单一风险。",
               "position": "单大师风格内建议 1–2 只核心标的；与战术策略、XRPS 战役仓独立配置。"
             },
             "metrics": {
-              "pe": 7.53,
+              "pe": 7.57,
               "pb": 0.94,
               "roe": 11.54,
-              "peg": 2.35,
+              "peg": 2.37,
               "earningsGrowth": 3.2,
               "profitMargins": 50.77,
-              "monthChangePct": 3.36,
-              "relativeStrength": 4.8,
-              "rangePosition": 0.97
+              "monthChangePct": 3.85,
+              "relativeStrength": 5.31,
+              "rangePosition": 0.99
             }
           }
         ],
         "learning": {
-          "revision": 1078,
+          "revision": 1079,
           "regime": "neutral",
-          "samples": 598,
-          "winRate": 94.5,
-          "avgReturnPct": 2.97,
-          "upgradeNote": null,
-          "lastUpgrade": "2026-12-28T02:40:04+00:00"
+          "samples": 596,
+          "winRate": 96.3,
+          "avgReturnPct": 3.43,
+          "upgradeNote": "近期表现反馈：pb↑",
+          "lastUpgrade": "2026-12-28T10:23:28+00:00"
         }
       },
       {
@@ -808,13 +809,13 @@
           }
         ],
         "learning": {
-          "revision": 1078,
+          "revision": 1079,
           "regime": "neutral",
-          "samples": 598,
+          "samples": 596,
           "winRate": 12.9,
-          "avgReturnPct": -14.54,
+          "avgReturnPct": -14.31,
           "upgradeNote": null,
-          "lastUpgrade": "2026-12-28T02:40:04+00:00"
+          "lastUpgrade": "2026-12-28T10:23:28+00:00"
         }
       },
       {
@@ -838,7 +839,7 @@
             "market": "A股",
             "sector": "白酒",
             "currency": "CNY",
-            "price": 1523.37,
+            "price": 1528.0,
             "matchScore": 81.0,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
@@ -856,21 +857,21 @@
               "trend": 3.3
             },
             "plan": {
-              "entry": "以 1523.37 为参考价，在优质复利逻辑未变前提下长期持有；好公司少动。",
+              "entry": "以 1528.0 为参考价，在优质复利逻辑未变前提下长期持有；好公司少动。",
               "holding": "5 年+；与伟大企业共同成长。",
               "risk": "商业模式被颠覆或管理层重大失误时退出。",
               "position": "单大师风格内建议 1–2 只核心标的；与战术策略、XRPS 战役仓独立配置。"
             },
             "metrics": {
-              "pe": 23.2,
-              "pb": 7.02,
+              "pe": 23.27,
+              "pb": 7.04,
               "roe": 31.18,
-              "peg": 5.8,
+              "peg": 5.82,
               "earningsGrowth": 4.0,
               "profitMargins": 47.95,
-              "monthChangePct": 5.25,
-              "relativeStrength": 6.69,
-              "rangePosition": 0.89
+              "monthChangePct": 5.57,
+              "relativeStrength": 7.03,
+              "rangePosition": 0.9
             }
           },
           {
@@ -916,13 +917,13 @@
           }
         ],
         "learning": {
-          "revision": 1078,
+          "revision": 1079,
           "regime": "neutral",
-          "samples": 598,
-          "winRate": 49.7,
-          "avgReturnPct": -1.54,
+          "samples": 596,
+          "winRate": 51.0,
+          "avgReturnPct": -1.47,
           "upgradeNote": null,
-          "lastUpgrade": "2026-12-28T02:40:04+00:00"
+          "lastUpgrade": "2026-12-28T10:23:28+00:00"
         }
       },
       {
@@ -946,39 +947,39 @@
             "market": "A股",
             "sector": "光模块",
             "currency": "CNY",
-            "price": 375.02,
-            "matchScore": 100.0,
+            "price": 369.02,
+            "matchScore": 99.5,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
             "reasons": [
-              "近一月 -27.34% — 市场悲观，邓普顿式逆向机会",
-              "近三月 -59.46% — 深度回调，关注基本面是否错杀",
+              "近一月 -28.51% — 市场悲观，邓普顿式逆向机会",
+              "近三月 -60.11% — 深度回调，关注基本面是否错杀",
               "价格接近 52 周底部 — 「极度悲观时买入」",
-              "PE 16.35 — 悲观中仍有估值支撑"
+              "PE 16.08 — 悲观中仍有估值支撑"
             ],
             "factors": {
-              "month": 17.79,
-              "quarter": 9.91,
-              "range": 15.62,
-              "pe": 9.36,
-              "roe": 6.29
+              "month": 17.38,
+              "quarter": 9.61,
+              "range": 15.26,
+              "pe": 9.17,
+              "roe": 6.12
             },
             "plan": {
-              "entry": "市场极度悲观、价格 375.02 处于低位区间时逆向买入；需确认基本面未实质性恶化。",
+              "entry": "市场极度悲观、价格 369.02 处于低位区间时逆向买入；需确认基本面未实质性恶化。",
               "holding": "等待情绪修复（2–5 年）；耐心是关键。",
               "risk": "若逆向逻辑被证伪（基本面崩塌），果断止损。",
               "position": "单大师风格内建议 1–2 只核心标的；与战术策略、XRPS 战役仓独立配置。"
             },
             "metrics": {
-              "pe": 16.35,
-              "pb": 4.68,
+              "pe": 16.08,
+              "pb": 4.61,
               "roe": 44.15,
-              "peg": 9.79,
+              "peg": 9.63,
               "earningsGrowth": 1.67,
               "profitMargins": 31.29,
-              "monthChangePct": -27.34,
-              "relativeStrength": -25.9,
-              "rangePosition": 0.02
+              "monthChangePct": -28.51,
+              "relativeStrength": -27.05,
+              "rangePosition": 0.01
             }
           },
           {
@@ -988,7 +989,7 @@
             "sector": "半导体",
             "currency": "USD",
             "price": 141.83,
-            "matchScore": 100.0,
+            "matchScore": 99.5,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
             "reasons": [
@@ -998,11 +999,11 @@
               "PE 15.23 — 悲观中仍有估值支撑"
             ],
             "factors": {
-              "month": 17.79,
-              "quarter": 9.91,
-              "range": 15.62,
-              "pe": 9.36,
-              "roe": 6.29
+              "month": 17.38,
+              "quarter": 9.61,
+              "range": 15.26,
+              "pe": 9.17,
+              "roe": 6.12
             },
             "plan": {
               "entry": "市场极度悲观、价格 141.83 处于低位区间时逆向买入；需确认基本面未实质性恶化。",
@@ -1024,13 +1025,13 @@
           }
         ],
         "learning": {
-          "revision": 1078,
+          "revision": 1079,
           "regime": "neutral",
-          "samples": 598,
-          "winRate": 11.9,
-          "avgReturnPct": -16.96,
+          "samples": 596,
+          "winRate": 11.2,
+          "avgReturnPct": -17.17,
           "upgradeNote": "近期表现反馈：month↓、range↓、pe↓、roe↓",
-          "lastUpgrade": "2026-12-28T02:40:04+00:00"
+          "lastUpgrade": "2026-12-28T10:23:28+00:00"
         }
       },
       {
@@ -1055,7 +1056,7 @@
             "sector": "电商云计算",
             "currency": "USD",
             "price": 274.21,
-            "matchScore": 88.9,
+            "matchScore": 88.8,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
             "reasons": [
@@ -1068,7 +1069,7 @@
               "month": 16.56,
               "rs": 14.49,
               "trend": 10.35,
-              "beta": 2.51
+              "beta": 2.45
             },
             "plan": {
               "entry": "趋势确认后于 274.21 附近顺势建仓；宏观与相对强度共振时加仓。",
@@ -1095,7 +1096,7 @@
             "sector": "社交广告",
             "currency": "USD",
             "price": 736.89,
-            "matchScore": 88.9,
+            "matchScore": 88.8,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
             "reasons": [
@@ -1108,7 +1109,7 @@
               "month": 16.56,
               "rs": 14.49,
               "trend": 10.35,
-              "beta": 2.51
+              "beta": 2.45
             },
             "plan": {
               "entry": "趋势确认后于 736.89 附近顺势建仓；宏观与相对强度共振时加仓。",
@@ -1130,13 +1131,13 @@
           }
         ],
         "learning": {
-          "revision": 1078,
+          "revision": 1079,
           "regime": "neutral",
-          "samples": 598,
-          "winRate": 54.3,
-          "avgReturnPct": -3.31,
+          "samples": 596,
+          "winRate": 54.5,
+          "avgReturnPct": -3.44,
           "upgradeNote": "近期表现反馈：beta↓",
-          "lastUpgrade": "2026-12-28T02:40:04+00:00"
+          "lastUpgrade": "2026-12-28T10:23:28+00:00"
         }
       },
       {
@@ -1160,7 +1161,7 @@
             "market": "A股",
             "sector": "精密减速器",
             "currency": "CNY",
-            "price": 329.7,
+            "price": 323.37,
             "matchScore": 100.0,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
@@ -1176,25 +1177,25 @@
               "tag": 15.64,
               "mcap": 11.17,
               "growth": 23.45,
-              "momentum": 3.67
+              "momentum": 3.56
             },
             "plan": {
-              "entry": "在 329.7 CNY 附近建立 conviction 仓位；从终端需求（算力/光互连/机器人）向上游追溯，独立验证瓶颈是否仍不可替代。",
+              "entry": "在 323.37 CNY 附近建立 conviction 仓位；从终端需求（算力/光互连/机器人）向上游追溯，独立验证瓶颈是否仍不可替代。",
               "holding": "6–18 个月；等待供应链重估、扩产瓶颈确认或并购催化，接受小盘科技股的较大波动。",
               "risk": "证伪点：技术路线变更、客户找到替代供应商、瓶颈环节扩产后稀缺性消失；不因 X/社交热度末段追高。",
               "position": "单大师风格内建议 1–2 只核心标的；与战术策略、XRPS 战役仓独立配置。"
             },
             "metrics": {
-              "pe": 402.28,
-              "pb": 16.71,
+              "pe": 394.35,
+              "pb": 16.38,
               "roe": 4.38,
-              "peg": 13.82,
+              "peg": 13.55,
               "earningsGrowth": 29.1,
               "profitMargins": 20.24,
-              "monthChangePct": 25.84,
-              "relativeStrength": 27.28,
-              "rangePosition": 0.49,
-              "marketCapB": 60.5,
+              "monthChangePct": 23.42,
+              "relativeStrength": 24.88,
+              "rangePosition": 0.47,
+              "marketCapB": 59.3,
               "bottleneckLayer": "精密减速器"
             }
           },
@@ -1204,7 +1205,7 @@
             "market": "A股",
             "sector": "半导体",
             "currency": "CNY",
-            "price": 111.34,
+            "price": 109.55,
             "matchScore": 91.8,
             "signal": "buy",
             "signalLabel": "符合风格 · 建议关注",
@@ -1223,34 +1224,34 @@
               "range": 11.34
             },
             "plan": {
-              "entry": "在 111.34 CNY 附近建立 conviction 仓位；从终端需求（算力/光互连/机器人）向上游追溯，独立验证瓶颈是否仍不可替代。",
+              "entry": "在 109.55 CNY 附近建立 conviction 仓位；从终端需求（算力/光互连/机器人）向上游追溯，独立验证瓶颈是否仍不可替代。",
               "holding": "6–18 个月；等待供应链重估、扩产瓶颈确认或并购催化，接受小盘科技股的较大波动。",
               "risk": "证伪点：技术路线变更、客户找到替代供应商、瓶颈环节扩产后稀缺性消失；不因 X/社交热度末段追高。",
               "position": "单大师风格内建议 1–2 只核心标的；与战术策略、XRPS 战役仓独立配置。"
             },
             "metrics": {
-              "pe": 122.33,
-              "pb": 5.51,
+              "pe": 120.38,
+              "pb": 5.43,
               "roe": 4.7,
-              "peg": 1.59,
+              "peg": 1.56,
               "earningsGrowth": 77.1,
               "profitMargins": 10.98,
-              "monthChangePct": -17.17,
-              "relativeStrength": -15.73,
-              "rangePosition": 0.24,
-              "marketCapB": 953.2,
+              "monthChangePct": -18.5,
+              "relativeStrength": -17.04,
+              "rangePosition": 0.22,
+              "marketCapB": 938.0,
               "bottleneckLayer": "晶圆制造"
             }
           }
         ],
         "learning": {
-          "revision": 1078,
+          "revision": 1079,
           "regime": "neutral",
-          "samples": 598,
-          "winRate": 53.7,
-          "avgReturnPct": -3.87,
+          "samples": 596,
+          "winRate": 51.8,
+          "avgReturnPct": -5.51,
           "upgradeNote": "近期表现反馈：momentum↓",
-          "lastUpgrade": "2026-12-28T02:40:04+00:00"
+          "lastUpgrade": "2026-12-28T10:23:28+00:00"
         },
         "xHandle": "@aleabitoreddit",
         "platform": "X",

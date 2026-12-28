@@ -1,7 +1,7 @@
 {
   "version": 1,
   "rulesVersion": "1.0.0",
-  "updatedAt": "2026-12-28T02:40:20+00:00",
+  "updatedAt": "2026-12-28T10:23:59+00:00",
   "symbol": "1810.HK",
   "symbolAlias": "HK01810",
   "name": "小米集团-W",
@@ -58,15 +58,15 @@
     }
   ],
   "quote": {
-    "price": 24.08,
+    "price": 23.94,
     "previousClose": 25.22,
-    "change": -1.14,
-    "changePct": -4.52,
+    "change": -1.28,
+    "changePct": -5.08,
     "dayOpen": 25.0,
     "dayHigh": 25.04,
-    "dayLow": 24.02,
-    "volume": 57385971,
-    "avgVolume20": 136818970,
+    "dayLow": 23.82,
+    "volume": 153756347,
+    "avgVolume20": 141891095,
     "asOf": "2026-12-28",
     "recentBars": [
       {
@@ -225,23 +225,23 @@
         "date": "2026-12-28",
         "open": 25.0,
         "high": 25.04,
-        "low": 24.02,
-        "close": 24.08,
-        "volume": 57385971
+        "low": 23.82,
+        "close": 23.94,
+        "volume": 153756347
       }
     ]
   },
   "positionInBox": 0.0,
   "advice": {
-    "action": "wait",
-    "actionLabel": "等待买区",
-    "tone": "neutral",
-    "operate": false,
-    "title": "现价 24.08 低于日常箱下沿",
-    "detail": "尚未进入第2份买区 23.00–24.00。收盘跌破 21.30 则清仓逻辑启动。",
-    "emptyAdvice": "等待进入 23.00–24.00",
-    "holdingAdvice": "持有观察；不在空白区加仓",
-    "zoneId": "gap_t1_t2"
+    "action": "buy",
+    "actionLabel": "买入第2份",
+    "tone": "buy",
+    "operate": true,
+    "title": "进入买区 23.00–24.00",
+    "detail": "现价 23.94。按收盘价确认后买入第2份（1/3）。每手 200 股。收盘跌破 21.30 全部止损。",
+    "emptyAdvice": "买入第2份（1/3）",
+    "holdingAdvice": "若尚未买过该档，可加第2份",
+    "zoneId": "t2"
   },
   "error": null
 }
