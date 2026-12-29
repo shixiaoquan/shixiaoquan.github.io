@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T11:48:56+00:00",
+  "updatedAt": "2026-12-29T13:48:19+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 6,
-    "pipelinesStale": 0,
-    "automation": "持续运行中",
+    "pipelinesHealthy": 2,
+    "pipelinesStale": 4,
+    "automation": "4 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-29T11:33:29+00:00",
+    "updatedAt": "2026-12-29T13:48:19+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -238,8 +238,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-29T11:33:29+00:00",
-      "status": "ok",
-      "ageMinutes": 15
+      "status": "stale",
+      "ageMinutes": 134
     },
     {
       "id": "macro",
@@ -247,8 +247,8 @@
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-29T11:33:21+00:00",
-      "status": "ok",
-      "ageMinutes": 15
+      "status": "stale",
+      "ageMinutes": 134
     },
     {
       "id": "truth",
@@ -256,8 +256,8 @@
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-29T10:55:32+00:00",
-      "status": "ok",
-      "ageMinutes": 53
+      "status": "stale",
+      "ageMinutes": 172
     },
     {
       "id": "wencai",
@@ -265,8 +265,8 @@
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-29T10:47:51+00:00",
-      "status": "ok",
-      "ageMinutes": 61
+      "status": "stale",
+      "ageMinutes": 180
     },
     {
       "id": "reports",
@@ -275,7 +275,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-29T19:48:56+08:00",
       "status": "ok",
-      "ageMinutes": 0
+      "ageMinutes": 119
     },
     {
       "id": "backtest",
@@ -284,9 +284,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-27T08:04:42+00:00",
       "status": "ok",
-      "ageMinutes": 3104
+      "ageMinutes": 3223
     }
   ],
-  "triggeredBy": "Generate Investment Report",
-  "runId": "52514075717"
+  "triggeredBy": "Continuous Evolution",
+  "runId": "52534151814"
 }
