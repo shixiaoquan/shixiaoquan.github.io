@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T23:55:31+00:00",
+  "updatedAt": "2026-12-30T00:26:38+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 3,
-    "pipelinesStale": 3,
-    "automation": "3 条流水线过期",
+    "pipelinesHealthy": 5,
+    "pipelinesStale": 1,
+    "automation": "1 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
   "evolution": {
     "strategyVersion": "v1.3.0",
     "strategyName": "三市场趋势策略（强趋势+突破过滤）",
-    "masterLearnRevision": 1083,
-    "masterLearnUpdatedAt": "2026-12-29T19:03:08+00:00",
-    "masterAvgWinRate": 38.7,
+    "masterLearnRevision": 1084,
+    "masterLearnUpdatedAt": "2026-12-30T00:26:02+00:00",
+    "masterAvgWinRate": 38.8,
     "recoHistoryRecords": 80,
     "strategyCatalogCount": 4,
     "currentPaperSystem": "XRPS-X-1.0",
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-29T21:25:16+00:00",
+    "updatedAt": "2026-12-30T00:26:37+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -163,6 +163,17 @@
     }
   },
   "recentLog": [
+    {
+      "at": "2026-12-30T00:26:17+00:00",
+      "type": "master_learn",
+      "revision": 1084,
+      "regime": "neutral",
+      "notes": {
+        "buffett": "近期表现反馈：roe↓、pe↓、margins↓、debt↓",
+        "graham": "近期表现反馈：pe↑、pb↑、dividend↑",
+        "templeton": "近期表现反馈：month↓、quarter↓、range↓、pe↓"
+      }
+    },
     {
       "at": "2026-12-29T19:03:19+00:00",
       "type": "master_learn",
@@ -225,18 +236,6 @@
         "soros": "近期表现反馈：beta↓",
         "serenity": "近期表现反馈：momentum↓"
       }
-    },
-    {
-      "at": "2026-12-28T02:40:10+00:00",
-      "type": "master_learn",
-      "revision": 1078,
-      "regime": "neutral",
-      "notes": {
-        "buffett": "近期表现反馈：roe↓、pe↓、margins↓、debt↓",
-        "templeton": "近期表现反馈：month↓、range↓、pe↓、roe↓",
-        "soros": "近期表现反馈：beta↓",
-        "serenity": "近期表现反馈：momentum↓"
-      }
     }
   ],
   "pipelines": [
@@ -245,18 +244,18 @@
       "name": "行情·荐股·模拟盘",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-29T19:03:38+00:00",
-      "status": "stale",
-      "ageMinutes": 291
+      "updatedAt": "2026-12-30T00:26:37+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "macro",
       "name": "宏观与跨资产",
       "schedule": "每 5 分钟",
       "workflow": "update-market-data.yml",
-      "updatedAt": "2026-12-29T19:03:28+00:00",
-      "status": "stale",
-      "ageMinutes": 292
+      "updatedAt": "2026-12-30T00:26:29+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "truth",
@@ -265,7 +264,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-29T23:55:29+00:00",
       "status": "ok",
-      "ageMinutes": 0
+      "ageMinutes": 31
     },
     {
       "id": "wencai",
@@ -274,7 +273,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-29T18:46:14+00:00",
       "status": "stale",
-      "ageMinutes": 309
+      "ageMinutes": 340
     },
     {
       "id": "reports",
@@ -283,7 +282,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-30T00:22:48+08:00",
       "status": "ok",
-      "ageMinutes": 452
+      "ageMinutes": 483
     },
     {
       "id": "backtest",
@@ -292,9 +291,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-27T08:04:42+00:00",
       "status": "ok",
-      "ageMinutes": 3830
+      "ageMinutes": 3861
     }
   ],
-  "triggeredBy": "Update Truth Social",
-  "runId": "52640950131"
+  "triggeredBy": "Update Market Data",
+  "runId": "52645606218"
 }
