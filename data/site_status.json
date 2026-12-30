@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T11:24:41+00:00",
+  "updatedAt": "2026-12-30T13:03:08+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 2,
-    "pipelinesStale": 4,
-    "automation": "4 条流水线过期",
+    "pipelinesHealthy": 3,
+    "pipelinesStale": 3,
+    "automation": "3 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -236,7 +236,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-30T06:59:42+00:00",
       "status": "stale",
-      "ageMinutes": 264
+      "ageMinutes": 363
     },
     {
       "id": "macro",
@@ -245,16 +245,16 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-30T06:59:34+00:00",
       "status": "stale",
-      "ageMinutes": 265
+      "ageMinutes": 363
     },
     {
       "id": "truth",
       "name": "Truth Social 镜像",
       "schedule": "每 10 分钟",
       "workflow": "update-truth-social.yml",
-      "updatedAt": "2026-12-30T05:21:52+00:00",
-      "status": "stale",
-      "ageMinutes": 362
+      "updatedAt": "2026-12-30T13:03:04+00:00",
+      "status": "ok",
+      "ageMinutes": 0
     },
     {
       "id": "wencai",
@@ -263,7 +263,7 @@
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-30T07:51:13+00:00",
       "status": "stale",
-      "ageMinutes": 213
+      "ageMinutes": 311
     },
     {
       "id": "reports",
@@ -272,7 +272,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-30T19:24:40+08:00",
       "status": "ok",
-      "ageMinutes": 0
+      "ageMinutes": 98
     },
     {
       "id": "backtest",
@@ -281,9 +281,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-27T08:04:42+00:00",
       "status": "ok",
-      "ageMinutes": 4519
+      "ageMinutes": 4618
     }
   ],
-  "triggeredBy": "Generate Investment Report",
-  "runId": "52739874336"
+  "triggeredBy": "Update Truth Social",
+  "runId": "52755495155"
 }
