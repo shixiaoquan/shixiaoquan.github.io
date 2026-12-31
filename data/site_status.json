@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T02:35:17+00:00",
+  "updatedAt": "2026-12-31T06:58:46+00:00",
   "mode": "github-actions",
   "summary": {
     "pipelinesTotal": 6,
-    "pipelinesHealthy": 3,
-    "pipelinesStale": 3,
-    "automation": "3 条流水线过期",
+    "pipelinesHealthy": 2,
+    "pipelinesStale": 4,
+    "automation": "4 条流水线过期",
     "deploy": "GitHub Pages · master 推送即发布",
     "resources": "零增量成本：GitHub Actions + 现有 Secrets + Cursor PR"
   },
@@ -105,7 +105,7 @@
     }
   },
   "evolutionQueue": {
-    "updatedAt": "2026-12-31T01:42:51+00:00",
+    "updatedAt": "2026-12-31T06:58:46+00:00",
     "tasks": [
       {
         "id": "fix-pipeline-market",
@@ -238,7 +238,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-31T01:42:51+00:00",
       "status": "stale",
-      "ageMinutes": 52
+      "ageMinutes": 315
     },
     {
       "id": "macro",
@@ -247,7 +247,7 @@
       "workflow": "update-market-data.yml",
       "updatedAt": "2026-12-31T01:42:43+00:00",
       "status": "stale",
-      "ageMinutes": 52
+      "ageMinutes": 316
     },
     {
       "id": "truth",
@@ -256,7 +256,7 @@
       "workflow": "update-truth-social.yml",
       "updatedAt": "2026-12-31T01:07:48+00:00",
       "status": "stale",
-      "ageMinutes": 87
+      "ageMinutes": 350
     },
     {
       "id": "wencai",
@@ -264,8 +264,8 @@
       "schedule": "每小时",
       "workflow": "update-wencai-data.yml",
       "updatedAt": "2026-12-31T02:34:21+00:00",
-      "status": "ok",
-      "ageMinutes": 0
+      "status": "stale",
+      "ageMinutes": 264
     },
     {
       "id": "reports",
@@ -274,7 +274,7 @@
       "workflow": "generate-investment-report.yml",
       "updatedAt": "2026-12-30T23:56:57+08:00",
       "status": "ok",
-      "ageMinutes": 638
+      "ageMinutes": 901
     },
     {
       "id": "backtest",
@@ -283,9 +283,9 @@
       "workflow": "weekly-backtest.yml",
       "updatedAt": "2026-12-27T08:04:42+00:00",
       "status": "ok",
-      "ageMinutes": 5430
+      "ageMinutes": 5694
     }
   ],
-  "triggeredBy": "Update Wencai Data",
-  "runId": "52887216963"
+  "triggeredBy": "Continuous Evolution",
+  "runId": "52919751338"
 }
