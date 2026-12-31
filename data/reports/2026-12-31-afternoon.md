@@ -1,9 +1,9 @@
 # 投资决策日报 · 收盘前瞻
 
-**2026年12月31日 15:50（北京时间）** · 午后至收盘策略 · 隔夜风险预案
+**2026年12月31日 19:43（北京时间）** · 午后至收盘策略 · 隔夜风险预案
 
 > 数据来源：Yahoo Finance · Frankfurter(ECB) · FRED · Finnhub · 同花顺问财 · 量化策略引擎  
-> 行情更新：2026-12-31 09:42 · 宏观：2026-12-31 09:42 · 问财：2026-12-31 10:34
+> 行情更新：2026-12-31 16:37 · 宏观：2026-12-31 16:37 · 问财：2026-12-31 18:40
 
 ---
 
@@ -11,11 +11,11 @@
 
 本报告为**收盘前瞻**，尾盘仓位管理、止损/止盈距离、次日开盘前需跟踪的变量。
 
-全球跟踪指数平均涨跌 **-0.09%**，综合情绪 **震荡**。指数方向不明，结构分化概率加大，宜精选个股、控制仓位，等待方向选择。
+全球跟踪指数平均涨跌 **-0.19%**，综合情绪 **震荡**。指数方向不明，结构分化概率加大，宜精选个股、控制仓位，等待方向选择。
 
 A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
-战役仓 XRPS 模拟收益率 +2.54%，按网格与月线纪律执行。
+战役仓 XRPS 模拟收益率 +3.61%，按网格与月线纪律执行。
 
 战术端暂无 buy 突破信号，建议以观察为主。
 
@@ -26,16 +26,16 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 ### 1.1 全球指数
 
 跟踪 6 只主要指数：上涨 **3** 只、
-下跌 **3** 只，平均涨跌 **-0.09%**。
+下跌 **3** 只，平均涨跌 **-0.19%**。
 
-**美股** -0.88%（偏弱）；**港股** +0.50%（偏强）；**A股** +0.25%（震荡）。相对强势区域：港股。相对弱势区域：美股，战术配置宜降权。
+**美股** -0.88%（偏弱）；**港股** +0.22%（震荡）；**A股** +0.76%（偏强）。相对强势区域：A股。相对弱势区域：美股，战术配置宜降权。
 
 **波动居前指数：**
 
-- **日经 225** 60,755.81，日涨跌 +1.35%（周 -0.42% / 月 +1.14%）
 - **道琼斯** 49,962.51，日涨跌 -0.98%（周 +0.36% / 月 -1.69%）
 - **标普 500** 7,331.44，日涨跌 -0.84%（周 +0.18% / 月 -0.18%）
 - **纳斯达克** 24,729.82，日涨跌 -0.83%（周 -0.07% / 月 +1.02%）
+- **上证指数** 3,610.97，日涨跌 +0.76%（周 +0.76% / 月 -1.55%）
 
 ### 1.2 A股短线情绪
 
@@ -43,11 +43,11 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 ### 1.3 宏观与跨资产
 
-- **VIX** 16.8（normal）
+- **VIX** 17.6（normal）
 - **美10Y收益率** 5.06%
 - **10Y-2Y 利差（FRED）** 0.23%（偏窄）
 - **USDCNH** 6.6700（日 —）
-- **美股行业**：能源 领涨，通信 靠后
+- **美股行业**：健康 领涨，材料 靠后
 
 **FRED 官方序列**
 - 美10年期国债收益率：5.07（变动 +0.60%，2026-12-29）
@@ -58,11 +58,11 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 - 美国CPI指数：337.2（变动 +1.39%，2026-11-01）
 
 **Finnhub 宏观要闻**
-- [Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5)（Reuters）
-- [Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5)（Reuters）
-- [Iranian state media carry video threatening Trump shooting - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB?oc=5)（Reuters）
-- [Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5)（Reuters）
-- [EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5)（Reuters）
+- [New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5)（Reuters）
+- [Oil prices up over 4% after report that US is weighing new Iran strikes - Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5)（Reuters）
+- [Gold heads for worst year since 2013 as rate hikes dim shine - Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5)（Reuters）
+- [Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5)（Reuters）
+- [Wallace and Gromit creator and F1 champion star in UK New Year honours - Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUG44RHlDZXZNTW5UbjloaVhLZmkyQThielZzQ0hfbzQ0cjJsd1VqaTNyNnVoYXVOYzVBWVQweElEbzRrLWRWMEViMUJYcDhUZTMtdFd2TVFOYjcxUTltbU5DbVQ1c3VYdWhjakJkb0liSk1CSG9aVDFNLWxHcVBWUVVIOXk0TzY3WFg0WmxQZjN1ejllWVVoWnlIVEJJZW40a1NDQTFlOA?oc=5)（Reuters）
 
 **财报日历（关注标的）**
 - **AXG** 2027-01-07  · EPS预期 —
@@ -71,7 +71,7 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 - **FPF** 2027-01-07  · EPS预期 —
 - **HELE** 2027-01-07  · EPS预期 2.29
 - **HURC** 2027-01-07  · EPS预期 —
-- 美股行业轮动：能源 领涨（+1.30%），通信 靠后。
+- 美股行业轮动：健康 领涨（-0.56%），材料 靠后。
 - FRED：10Y-2Y 利差偏窄，宏观流动性预期趋紧。
 
 *数据源：Yahoo Finance、Frankfurter (ECB)、FRED (St. Louis Fed)、Finnhub*
@@ -86,17 +86,17 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 **标的**：小米集团（1810.HK）
 
-**模拟净值**：收益率 +2.54%，仓位 63.4%，持股 26,937 股，均价 24.87。
+**模拟净值**：收益率 +3.61%，仓位 63.7%，持股 26,937 股，均价 24.87。
 
 **月线状态**：连续 **1** 个月收跌，上月 -4.91%，近两月累计 +10.23%，近三月累计 -3.05%。我们判断当前仍处于 XRPS「股数积累」逻辑占优的阶段，浮亏不应成为削减核心仓的理由。
 
 **阶段判断**：滚动做 T 期——上涨分批卖、回撤分批买，利润来自波动而非单边预测。
 
-**现价参考**：24.12 HKD。
+**现价参考**：24.52 HKD。
 
-- 下一档**滚动卖出**（涨 40%）：触发价 **36.12**，距现价 +49.80%。
+- 下一档**滚动卖出**（涨 40%）：触发价 **36.12**，距现价 +47.30%。
 
-- 下一档**回撤买回**（回撤 30%）：触发价 **21.91**，距现价 +9.20%。
+- 下一档**回撤买回**（回撤 30%）：触发价 **21.91**，距现价 +10.60%。
 
 - XRPS-X 运行正常：股数优先、成本优先、核心仓保留。
 
@@ -106,19 +106,19 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 ## 三、战术实验（荐股 v1.3）
 
-**全市场扫描**：A股最高 绿的谐波(77.6分) · 港股最高 京东集团(46.7分) · 美股最高 亚马逊(63.4分)
+**全市场扫描**：A股最高 绿的谐波(80.1分) · 港股最高 京东集团(56.1分) · 美股最高 Meta(67.0分)
 
 **今日各市场代表标的**（v1.3 强趋势+突破过滤）：
 
-- **绿的谐波**（A股）| 弱信号观察 | 评分 77.6 | 待突破 | 趋势过滤未过 | 止损缓冲 17.4% / 目标空间 62.6% | 决策 49.1
+- **绿的谐波**（A股）| 弱信号观察 | 评分 80.1 | 待突破 | 趋势过滤未过 | 止损缓冲 16.7% / 目标空间 60.0% | 决策 51.6
 
   - 逻辑：价格站上 20 日均线；价格站上 60 日均线；均线多头排列
 
-- **亚马逊**（美股）| 弱信号观察 | 评分 63.4 | 待突破 | 趋势过滤未过 | 止损缓冲 5.3% / 目标空间 19.0% | 决策 49.1
+- **Meta**（美股）| 弱信号观察 | 评分 67.0 | 待突破 | 趋势过滤未过 | 止损缓冲 7.8% / 目标空间 28.2% | 决策 51.6
 
   - 逻辑：价格站上 20 日均线；价格站上 60 日均线；均线多头排列
 
-- **京东集团**（港股）| 弱信号观察 | 评分 46.7 | 待突破 | 趋势过滤未过 | 止损缓冲 5.8% / 目标空间 21.0% | 决策 49.1
+- **京东集团**（港股）| 弱信号观察 | 评分 56.1 | 待突破 | 趋势过滤未过 | 止损缓冲 5.6% / 目标空间 20.2% | 决策 49.1
 
   - 逻辑：价格站上 20 日均线；价格站上 60 日均线；均线多头排列
 
@@ -134,35 +134,35 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 ## 四、投资大师风格荐股
 
-基于候选池基本面与价格特征，模拟 **7** 位投资大师选股框架（v1.2.1088）。
+基于候选池基本面与价格特征，模拟 **7** 位投资大师选股框架（v1.2.1089）。
 
-*在线学习：市场环境 neutral · 修订 r1088*
+*在线学习：市场环境 neutral · 修订 r1089*
 
 
 ### 沃伦·巴菲特 · 价值投资
 
 *以合理价格买入具有宽阔护城河、稳定盈利能力的优质企业，长期持有。*
 
-- **中际旭创**（A股）| 匹配 99.5 | 符合风格 · 建议关注 | PE 16.7 · PEG 9.97 · ROE 44.1%
+- **中际旭创**（A股）| 匹配 98.1 | 符合风格 · 建议关注 | PE 15.9 · PEG 9.52 · ROE 44.1%
 
-  - ROE 44.15% — 资本回报优秀，符合巴菲特护城河标准；PE 16.66 — 估值在能力圈合理区间
+  - ROE 44.15% — 资本回报优秀，符合巴菲特护城河标准；PE 15.89 — 估值在能力圈合理区间
 
-- **宁德时代**（A股）| 匹配 99.5 | 符合风格 · 建议关注 | PE 11.2 · PEG 0.86 · ROE 24.4%
+- **宁德时代**（A股）| 匹配 98.1 | 符合风格 · 建议关注 | PE 11.2 · PEG 0.86 · ROE 24.4%
 
-  - ROE 24.41% — 资本回报优秀，符合巴菲特护城河标准；PE 11.21 — 估值在能力圈合理区间
+  - ROE 24.41% — 资本回报优秀，符合巴菲特护城河标准；PE 11.23 — 估值在能力圈合理区间
 
 
 ### 本杰明·格雷厄姆 · 深度价值
 
 *安全边际是投资核心：在价格显著低于内在价值时分批买入，分散持有。*
 
-- **中国平安**（A股）| 匹配 97.1 | 符合风格 · 建议关注 | PE 11.1 · ROE 8.6%
+- **中国平安**（A股）| 匹配 97.8 | 符合风格 · 建议关注 | PE 11.3 · ROE 8.6%
 
-  - PE 11.09 — 深度价值区间，安全边际充足；PB 0.97 — 资产折价，经典格雷厄姆信号
+  - PE 11.35 — 深度价值区间，安全边际充足；PB 0.98 — 资产折价，经典格雷厄姆信号
 
-- **京东集团**（港股）| 匹配 92.9 | 符合风格 · 建议关注 | PE 16.5 · PEG 0.46 · ROE 7.0%
+- **京东集团**（港股）| 匹配 93.5 | 符合风格 · 建议关注 | PE 16.7 · PEG 0.47 · ROE 7.0%
 
-  - PE 16.48 — 低于市场平均，具备安全边际；PB 1.08 — 资产折价，经典格雷厄姆信号
+  - PE 16.67 — 低于市场平均，具备安全边际；PB 1.09 — 资产折价，经典格雷厄姆信号
 
 
 ### 彼得·林奇 · 成长合理价 GARP
@@ -182,7 +182,7 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 *以合理价格买入伟大的公司，胜过于以便宜价格买入平庸的公司。*
 
-- **贵州茅台**（A股）| 匹配 81.0 | 符合风格 · 建议关注 | PE 23.3 · PEG 5.83 · ROE 31.2%
+- **贵州茅台**（A股）| 匹配 81.0 | 符合风格 · 建议关注 | PE 23.9 · PEG 5.97 · ROE 31.2%
 
   - ROE 31.18% — 优质复利机器，芒格会长期持有；净利率 47.95% — 轻资产高毛利特征
 
@@ -195,13 +195,13 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 *在最大悲观时买入，在最大乐观时卖出；关注被错杀的优质资产。*
 
-- **中际旭创**（A股）| 匹配 91.6 | 符合风格 · 建议关注 | PE 16.7 · PEG 9.97 · ROE 44.1%
+- **中际旭创**（A股）| 匹配 90.2 | 符合风格 · 建议关注 | PE 15.9 · PEG 9.52 · ROE 44.1%
 
-  - 近一月 -25.58% — 市场悲观，邓普顿式逆向机会；近三月 -60.24% — 深度回调，关注基本面是否错杀
+  - 近一月 -26.25% — 市场悲观，邓普顿式逆向机会；近三月 -60.4% — 深度回调，关注基本面是否错杀
 
-- **阿里巴巴**（港股）| 匹配 86.4 | 符合风格 · 建议关注 | PE 12.2 · PEG 6.19 · ROE 9.7%
+- **英伟达**（美股）| 匹配 90.2 | 符合风格 · 建议关注 | PE 14.7 · PEG 0.14 · ROE 117.4%
 
-  - 近一月 -8.31% — 市场悲观，邓普顿式逆向机会；近三月 -24.72% — 深度回调，关注基本面是否错杀
+  - 近一月 -10.27% — 市场悲观，邓普顿式逆向机会；近三月 -40.19% — 深度回调，关注基本面是否错杀
 
 
 ### 乔治·索罗斯 · 宏观趋势
@@ -210,22 +210,22 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 - **Meta**（美股）| 匹配 89.3 | 符合风格 · 建议关注 | PE 24.1 · PEG 9.08 · ROE 32.3%
 
-  - 近一月 +14.89% — 趋势强劲，反身性正反馈；相对强度 +15.07% — 跑赢大盘，宏观共振
+  - 近一月 +11.41% — 趋势强劲，反身性正反馈；相对强度 +11.59% — 跑赢大盘，宏观共振
 
-- **亚马逊**（美股）| 匹配 83.0 | 符合风格 · 建议关注 | PE 22.0 · ROE 27.4%
+- **绿的谐波**（A股）| 匹配 87.0 | 符合风格 · 建议关注 | PE 382.1 · PEG 13.13 · ROE 4.4%
 
-  - 相对强度 +8.0% — 跑赢大盘，宏观共振；均线多头排列 — 趋势交易确认
+  - 近一月 +9.84% — 趋势强劲，反身性正反馈；相对强度 +11.39% — 跑赢大盘，宏观共振
 
 
 ### 白毛股神 Serenity · 卡脖子 · 瓶颈猎手
 
 *Own the bottleneck, not the brand — 不买 AI/机器人终端龙头，寻找供应链中绕不过、短期内无法替代的上游稀缺环节（紫苏叶理论）。*
 
-- **绿的谐波**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 359.4 · PEG 12.35 · ROE 4.4%
+- **绿的谐波**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 382.1 · PEG 13.13 · ROE 4.4%
 
   - 精密减速器 — AI/机器人供应链瓶颈相关环节；紫苏叶环节 · 精密减速器 — 人形机器人卡脖子环节
 
-- **中芯国际**（A股）| 匹配 96.1 | 符合风格 · 建议关注 | PE 119.5 · PEG 1.55 · ROE 4.7%
+- **中芯国际**（A股）| 匹配 96.1 | 符合风格 · 建议关注 | PE 123.0 · PEG 1.60 · ROE 4.7%
 
   - 半导体 — AI/机器人供应链瓶颈相关环节；紫苏叶环节 · 晶圆制造 — AI 算力上游产能瓶颈
 
