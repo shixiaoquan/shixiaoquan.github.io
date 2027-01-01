@@ -1,9 +1,9 @@
 # 投资决策日报 · 收盘前瞻
 
-**2027年01月01日 16:00（北京时间）** · 午后至收盘策略 · 隔夜风险预案
+**2027年01月01日 19:56（北京时间）** · 午后至收盘策略 · 隔夜风险预案
 
 > 数据来源：Yahoo Finance · Frankfurter(ECB) · FRED · Finnhub · 同花顺问财 · 量化策略引擎  
-> 行情更新：2027-01-01 10:53 · 宏观：2027-01-01 10:53 · 问财：2027-01-01 08:24
+> 行情更新：2027-01-01 18:32 · 宏观：2027-01-01 18:32 · 问财：2027-01-01 16:08
 
 ---
 
@@ -58,11 +58,11 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 - 美国CPI指数：337.2（变动 +1.39%，2026-11-01）
 
 **Finnhub 宏观要闻**
-- [US stocks stumble to end 2026, down for fourth straight day - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5)（Reuters）
 - [World welcomes 2027 with fireworks and hopes for peace - Reuters](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5)（Reuters）
-- [Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5)（Reuters）
-- [US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5)（Reuters）
+- [Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5)（Reuters）
+- [US stocks stumble to end 2026, down for fourth straight day - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5)（Reuters）
 - [Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5)（Reuters）
+- [FAA strikes deal for potential stake in AI firm Air Space Intelligence](https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html)（CNBC）
 
 **财报日历（关注标的）**
 - **ACP** 2027-01-08  · EPS预期 —
@@ -135,20 +135,20 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 ## 四、投资大师风格荐股
 
-基于候选池基本面与价格特征，模拟 **7** 位投资大师选股框架（v1.2.1092）。
+基于候选池基本面与价格特征，模拟 **7** 位投资大师选股框架（v1.2.1093）。
 
-*在线学习：市场环境 neutral · 修订 r1092*
+*在线学习：市场环境 neutral · 修订 r1093*
 
 
 ### 沃伦·巴菲特 · 价值投资
 
 *以合理价格买入具有宽阔护城河、稳定盈利能力的优质企业，长期持有。*
 
-- **中际旭创**（A股）| 匹配 95.7 | 符合风格 · 建议关注 | PE 16.1 · PEG 9.61 · ROE 44.1%
+- **中际旭创**（A股）| 匹配 94.3 | 符合风格 · 建议关注 | PE 15.9 · PEG 9.52 · ROE 44.1%
 
-  - ROE 44.15% — 资本回报优秀，符合巴菲特护城河标准；PE 16.05 — 估值在能力圈合理区间
+  - ROE 44.15% — 资本回报优秀，符合巴菲特护城河标准；PE 15.89 — 估值在能力圈合理区间
 
-- **宁德时代**（A股）| 匹配 95.7 | 符合风格 · 建议关注 | PE 11.2 · PEG 0.86 · ROE 24.4%
+- **宁德时代**（A股）| 匹配 94.3 | 符合风格 · 建议关注 | PE 11.2 · PEG 0.86 · ROE 24.4%
 
   - ROE 24.41% — 资本回报优秀，符合巴菲特护城河标准；PE 11.23 — 估值在能力圈合理区间
 
@@ -159,9 +159,9 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 - **中国平安**（A股）| 匹配 100.0 | 符合风格 · 建议关注 | PE 11.3 · ROE 8.6%
 
-  - PE 11.26 — 深度价值区间，安全边际充足；PB 0.98 — 资产折价，经典格雷厄姆信号
+  - PE 11.35 — 深度价值区间，安全边际充足；PB 0.98 — 资产折价，经典格雷厄姆信号
 
-- **京东集团**（港股）| 匹配 98.4 | 符合风格 · 建议关注 | PE 16.5 · PEG 0.47 · ROE 7.0%
+- **京东集团**（港股）| 匹配 99.0 | 符合风格 · 建议关注 | PE 16.5 · PEG 0.47 · ROE 7.0%
 
   - PE 16.51 — 低于市场平均，具备安全边际；PB 1.09 — 资产折价，经典格雷厄姆信号
 
@@ -196,11 +196,11 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 *在最大悲观时买入，在最大乐观时卖出；关注被错杀的优质资产。*
 
-- **中际旭创**（A股）| 匹配 89.9 | 符合风格 · 建议关注 | PE 16.1 · PEG 9.61 · ROE 44.1%
+- **中际旭创**（A股）| 匹配 88.6 | 符合风格 · 建议关注 | PE 15.9 · PEG 9.52 · ROE 44.1%
 
   - 近一月 -26.25% — 市场悲观，邓普顿式逆向机会；近三月 -60.4% — 深度回调，关注基本面是否错杀
 
-- **英伟达**（美股）| 匹配 89.9 | 符合风格 · 建议关注 | PE 14.5 · PEG 0.13 · ROE 117.4%
+- **英伟达**（美股）| 匹配 88.6 | 符合风格 · 建议关注 | PE 14.5 · PEG 0.13 · ROE 117.4%
 
   - 近一月 -13.79% — 市场悲观，邓普顿式逆向机会；近三月 -40.55% — 深度回调，关注基本面是否错杀
 
@@ -226,7 +226,7 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
   - 精密减速器 — AI/机器人供应链瓶颈相关环节；紫苏叶环节 · 精密减速器 — 人形机器人卡脖子环节
 
-- **中芯国际**（A股）| 匹配 96.1 | 符合风格 · 建议关注 | PE 119.0 · PEG 1.54 · ROE 4.7%
+- **中芯国际**（A股）| 匹配 96.1 | 符合风格 · 建议关注 | PE 123.0 · PEG 1.60 · ROE 4.7%
 
   - 半导体 — AI/机器人供应链瓶颈相关环节；紫苏叶环节 · 晶圆制造 — AI 算力上游产能瓶颈
 
@@ -245,7 +245,7 @@ A股问财短线情绪 **偏多**，与全球指数判断对照使用。
 
 - 战术自适应：门槛 +0 · 港股 T+5 胜率 37.5% 偏低，门槛 +1（市场门槛→+1）; buy 样本不足，主要依据 watch 池、市场与决策分桶观察
 
-- 队列待办：**流水线过期 · 行情·荐股·模拟盘** — 检查工作流 update-market-data.yml 日志与 Secrets。
+- 队列待办：**流水线过期 · 问财自然语言筛选** — 检查工作流 update-wencai-data.yml 日志与 Secrets。
 
 ---
 
